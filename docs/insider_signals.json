@@ -1,27 +1,97 @@
 {
-  "date": "2026-11-13",
-  "last_notified_date": "2026-11-13",
+  "date": "2026-12-03",
+  "last_notified_date": "2026-12-03",
   "signals": {
     "AAPL": {
       "insider_signal": {
         "ticker": "AAPL",
         "days_back": 60,
         "open_market_buys": 0,
-        "open_market_sells": 10,
-        "compensation_grants": 0,
-        "net_open_market_value": -14383074.15,
-        "net_open_market_fmt": "-$14.4M",
+        "open_market_sells": 9,
+        "compensation_grants": 1,
+        "net_open_market_value": -74703352.23,
+        "net_open_market_fmt": "-$74.7M",
         "largest_single_transaction": {
-          "name": "Ternus John",
+          "name": "Khan Sabih",
           "direction": "sell",
-          "dollar_value": 4248751.64,
-          "dollar_fmt": "$4.2M",
-          "date": "2026-10-02",
-          "shares_traded": 12746,
-          "price_per_share": 333.34,
+          "dollar_value": 19594300.0,
+          "dollar_fmt": "$19.6M",
+          "date": "2026-11-27",
+          "shares_traded": 55000,
+          "price_per_share": 356.26,
           "transaction_code": ""
         },
         "notable_transactions": [
+          {
+            "name": "Khan Sabih",
+            "direction": "sell",
+            "dollar_value": 19594300.0,
+            "dollar_fmt": "$19.6M",
+            "date": "2026-11-27",
+            "shares_traded": 55000,
+            "price_per_share": 356.26,
+            "transaction_code": ""
+          },
+          {
+            "name": "Khan Sabih",
+            "direction": "sell",
+            "dollar_value": 19215900.0,
+            "dollar_fmt": "$19.2M",
+            "date": "2026-11-25",
+            "shares_traded": 55000,
+            "price_per_share": 349.38,
+            "transaction_code": ""
+          },
+          {
+            "name": "Newstead Jennifer",
+            "direction": "sell",
+            "dollar_value": 833448.88,
+            "dollar_fmt": "$833K",
+            "date": "2026-11-24",
+            "shares_traded": 2398,
+            "price_per_share": 347.56,
+            "transaction_code": ""
+          },
+          {
+            "name": "Newstead Jennifer",
+            "direction": "sell",
+            "dollar_value": 845942.46,
+            "dollar_fmt": "$846K",
+            "date": "2026-11-17",
+            "shares_traded": 2398,
+            "price_per_share": 352.77,
+            "transaction_code": ""
+          },
+          {
+            "name": "LEVINSON ARTHUR D",
+            "direction": "sell",
+            "dollar_value": 18805303.44,
+            "dollar_fmt": "$18.8M",
+            "date": "2026-11-16",
+            "shares_traded": 53208,
+            "price_per_share": 353.43,
+            "transaction_code": ""
+          },
+          {
+            "name": "LEVINSON ARTHUR D",
+            "direction": "sell",
+            "dollar_value": 12960349.92,
+            "dollar_fmt": "$13.0M",
+            "date": "2026-11-16",
+            "shares_traded": 36792,
+            "price_per_share": 352.26,
+            "transaction_code": ""
+          },
+          {
+            "name": "Newstead Jennifer",
+            "direction": "sell",
+            "dollar_value": 842912.64,
+            "dollar_fmt": "$843K",
+            "date": "2026-11-10",
+            "shares_traded": 2399,
+            "price_per_share": 351.36,
+            "transaction_code": ""
+          },
           {
             "name": "Newstead Jennifer",
             "direction": "sell",
@@ -41,86 +111,6 @@
             "shares_traded": 2399,
             "price_per_share": 343.36,
             "transaction_code": ""
-          },
-          {
-            "name": "Newstead Jennifer",
-            "direction": "sell",
-            "dollar_value": 814748.38,
-            "dollar_fmt": "$815K",
-            "date": "2026-10-20",
-            "shares_traded": 2399,
-            "price_per_share": 339.62,
-            "transaction_code": ""
-          },
-          {
-            "name": "Newstead Jennifer",
-            "direction": "sell",
-            "dollar_value": 827655,
-            "dollar_fmt": "$828K",
-            "date": "2026-10-13",
-            "shares_traded": 2399,
-            "price_per_share": 345,
-            "transaction_code": ""
-          },
-          {
-            "name": "Newstead Jennifer",
-            "direction": "sell",
-            "dollar_value": 796491.99,
-            "dollar_fmt": "$796K",
-            "date": "2026-10-06",
-            "shares_traded": 2399,
-            "price_per_share": 332.01,
-            "transaction_code": ""
-          },
-          {
-            "name": "Ternus John",
-            "direction": "sell",
-            "dollar_value": 1254023.7,
-            "dollar_fmt": "$1.3M",
-            "date": "2026-10-02",
-            "shares_traded": 3754,
-            "price_per_share": 334.05,
-            "transaction_code": ""
-          },
-          {
-            "name": "Ternus John",
-            "direction": "sell",
-            "dollar_value": 4248751.64,
-            "dollar_fmt": "$4.2M",
-            "date": "2026-10-02",
-            "shares_traded": 12746,
-            "price_per_share": 333.34,
-            "transaction_code": ""
-          },
-          {
-            "name": "Ternus John",
-            "direction": "sell",
-            "dollar_value": 1776926.48,
-            "dollar_fmt": "$1.8M",
-            "date": "2026-10-02",
-            "shares_traded": 5348,
-            "price_per_share": 332.26,
-            "transaction_code": ""
-          },
-          {
-            "name": "Ternus John",
-            "direction": "sell",
-            "dollar_value": 1181038.32,
-            "dollar_fmt": "$1.2M",
-            "date": "2026-10-02",
-            "shares_traded": 3564,
-            "price_per_share": 331.38,
-            "transaction_code": ""
-          },
-          {
-            "name": "O'BRIEN DEIRDRE",
-            "direction": "sell",
-            "dollar_value": 1878243.75,
-            "dollar_fmt": "$1.9M",
-            "date": "2026-10-02",
-            "shares_traded": 5625,
-            "price_per_share": 333.91,
-            "transaction_code": ""
           }
         ],
         "signal_strength": "strong_sell",
@@ -128,114 +118,134 @@
       },
       "trump_mentions": [
         {
-          "headline": "Trump Wants Apple’s Tim Cook to Run Nvidia",
-          "date": "2026-11-13 12:42",
-          "summary": "Jensen Huang is out, the president has already named his pick, and the board that actually decides hasn't said a word. With earnings days away, Nvidia faces a succession fight that could turn politica",
+          "headline": "BB Stock Eyes Best Year Since 2003: Traders See A BlackBerry Payday In Trump’s Push To Guard US Secrets",
+          "date": "2026-12-03 06:54",
+          "summary": "BlackBerry’s SecuSUITE is already on an NSA list for classified systems, and Canada extended its contract through 2033.",
           "source": "Yahoo",
           "keyword_matched": "trump",
           "sentiment_hint": "neutral"
         }
       ],
-      "scanned_at": "2026-11-13T18:45:07.498066"
+      "scanned_at": "2026-12-03T13:50:06.385486"
     },
     "NVDA": {
       "insider_signal": {
         "ticker": "NVDA",
         "days_back": 60,
         "open_market_buys": 0,
-        "open_market_sells": 8,
-        "compensation_grants": 2,
-        "net_open_market_value": -314582260.44,
-        "net_open_market_fmt": "-$314.6M",
+        "open_market_sells": 10,
+        "compensation_grants": 0,
+        "net_open_market_value": -3712458.2,
+        "net_open_market_fmt": "-$3.7M",
         "largest_single_transaction": {
-          "name": "STEVENS MARK A",
+          "name": "Teter Timothy S.",
           "direction": "sell",
-          "dollar_value": 297942896.4,
-          "dollar_fmt": "$297.9M",
-          "date": "2026-09-18",
-          "shares_traded": 1356000,
-          "price_per_share": 219.7219,
+          "dollar_value": 721614.74,
+          "dollar_fmt": "$722K",
+          "date": "2026-11-19",
+          "shares_traded": 4860,
+          "price_per_share": 148.4804,
           "transaction_code": ""
         },
         "notable_transactions": [
           {
             "name": "Teter Timothy S.",
             "direction": "sell",
-            "dollar_value": 1006641.8,
-            "dollar_fmt": "$1.0M",
-            "date": "2026-09-21",
-            "shares_traded": 4499,
-            "price_per_share": 223.7479,
+            "dollar_value": 222067.53,
+            "dollar_fmt": "$222K",
+            "date": "2026-11-19",
+            "shares_traded": 1410,
+            "price_per_share": 157.4947,
             "transaction_code": ""
           },
           {
             "name": "Teter Timothy S.",
             "direction": "sell",
-            "dollar_value": 3006253.07,
-            "dollar_fmt": "$3.0M",
-            "date": "2026-09-21",
-            "shares_traded": 13478,
-            "price_per_share": 223.0489,
+            "dollar_value": 373439.69,
+            "dollar_fmt": "$373K",
+            "date": "2026-11-19",
+            "shares_traded": 2383,
+            "price_per_share": 156.7099,
             "transaction_code": ""
           },
           {
             "name": "Teter Timothy S.",
             "direction": "sell",
-            "dollar_value": 2773637.72,
-            "dollar_fmt": "$2.8M",
-            "date": "2026-09-21",
-            "shares_traded": 12483,
-            "price_per_share": 222.1932,
+            "dollar_value": 359656.34,
+            "dollar_fmt": "$360K",
+            "date": "2026-11-19",
+            "shares_traded": 2312,
+            "price_per_share": 155.5607,
             "transaction_code": ""
           },
           {
-            "name": "STEVENS MARK A",
+            "name": "Teter Timothy S.",
             "direction": "sell",
-            "dollar_value": 2204199.0,
-            "dollar_fmt": "$2.2M",
-            "date": "2026-09-18",
-            "shares_traded": 10000,
-            "price_per_share": 220.4199,
+            "dollar_value": 225558.77,
+            "dollar_fmt": "$226K",
+            "date": "2026-11-19",
+            "shares_traded": 1459,
+            "price_per_share": 154.5982,
             "transaction_code": ""
           },
           {
-            "name": "STEVENS MARK A",
+            "name": "Teter Timothy S.",
             "direction": "sell",
-            "dollar_value": 297942896.4,
-            "dollar_fmt": "$297.9M",
-            "date": "2026-09-18",
-            "shares_traded": 1356000,
-            "price_per_share": 219.7219,
+            "dollar_value": 455648.6,
+            "dollar_fmt": "$456K",
+            "date": "2026-11-19",
+            "shares_traded": 2971,
+            "price_per_share": 153.3654,
             "transaction_code": ""
           },
           {
-            "name": "Kress Colette",
+            "name": "Teter Timothy S.",
             "direction": "sell",
-            "dollar_value": 2166945.7,
-            "dollar_fmt": "$2.2M",
-            "date": "2026-09-17",
-            "shares_traded": 9868,
-            "price_per_share": 219.5932,
+            "dollar_value": 626671.36,
+            "dollar_fmt": "$627K",
+            "date": "2026-11-19",
+            "shares_traded": 4104,
+            "price_per_share": 152.6977,
             "transaction_code": ""
           },
           {
-            "name": "Kress Colette",
+            "name": "Teter Timothy S.",
             "direction": "sell",
-            "dollar_value": 4461161.35,
-            "dollar_fmt": "$4.5M",
-            "date": "2026-09-17",
-            "shares_traded": 20369,
-            "price_per_share": 219.0172,
+            "dollar_value": 141128.24,
+            "dollar_fmt": "$141K",
+            "date": "2026-11-19",
+            "shares_traded": 930,
+            "price_per_share": 151.7508,
             "transaction_code": ""
           },
           {
-            "name": "Kress Colette",
+            "name": "Teter Timothy S.",
             "direction": "sell",
-            "dollar_value": 1020525.41,
-            "dollar_fmt": "$1.0M",
-            "date": "2026-09-17",
-            "shares_traded": 4681,
-            "price_per_share": 218.0144,
+            "dollar_value": 174476.3,
+            "dollar_fmt": "$174K",
+            "date": "2026-11-19",
+            "shares_traded": 1160,
+            "price_per_share": 150.4106,
+            "transaction_code": ""
+          },
+          {
+            "name": "Teter Timothy S.",
+            "direction": "sell",
+            "dollar_value": 412196.62,
+            "dollar_fmt": "$412K",
+            "date": "2026-11-19",
+            "shares_traded": 2760,
+            "price_per_share": 149.3466,
+            "transaction_code": ""
+          },
+          {
+            "name": "Teter Timothy S.",
+            "direction": "sell",
+            "dollar_value": 721614.74,
+            "dollar_fmt": "$722K",
+            "date": "2026-11-19",
+            "shares_traded": 4860,
+            "price_per_share": 148.4804,
             "transaction_code": ""
           }
         ],
@@ -243,17 +253,17 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-11-13T18:45:09.683458"
+      "scanned_at": "2026-12-03T13:50:07.319324"
     },
     "MSFT": {
       "insider_signal": {
         "ticker": "MSFT",
         "days_back": 60,
         "open_market_buys": 0,
-        "open_market_sells": 7,
-        "compensation_grants": 3,
-        "net_open_market_value": -7996209.23,
-        "net_open_market_fmt": "-$8.0M",
+        "open_market_sells": 9,
+        "compensation_grants": 1,
+        "net_open_market_value": -9273531.2,
+        "net_open_market_fmt": "-$9.3M",
         "largest_single_transaction": {
           "name": "Hood Amy",
           "direction": "sell",
@@ -265,6 +275,36 @@
           "transaction_code": ""
         },
         "notable_transactions": [
+          {
+            "name": "Coleman Amy",
+            "direction": "sell",
+            "dollar_value": 221289.65,
+            "dollar_fmt": "$221K",
+            "date": "2026-11-30",
+            "shares_traded": 449,
+            "price_per_share": 492.85,
+            "transaction_code": ""
+          },
+          {
+            "name": "Jolla Alice L.",
+            "direction": "sell",
+            "dollar_value": 217839.7,
+            "dollar_fmt": "$218K",
+            "date": "2026-11-30",
+            "shares_traded": 442,
+            "price_per_share": 492.85,
+            "transaction_code": ""
+          },
+          {
+            "name": "Numoto Takeshi",
+            "direction": "sell",
+            "dollar_value": 2655000,
+            "dollar_fmt": "$2.7M",
+            "date": "2026-11-10",
+            "shares_traded": 5000,
+            "price_per_share": 531,
+            "transaction_code": ""
+          },
           {
             "name": "Hood Amy",
             "direction": "sell",
@@ -304,23 +344,22 @@
             "shares_traded": 2927,
             "price_per_share": 545.7722,
             "transaction_code": ""
-          },
-          {
-            "name": "Hood Amy",
-            "direction": "sell",
-            "dollar_value": 1845237.94,
-            "dollar_fmt": "$1.8M",
-            "date": "2026-10-13",
-            "shares_traded": 3387,
-            "price_per_share": 544.8001,
-            "transaction_code": ""
           }
         ],
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-11-13T18:45:10.944511"
+      "trump_mentions": [
+        {
+          "headline": "BB Stock Eyes Best Year Since 2003: Traders See A BlackBerry Payday In Trump’s Push To Guard US Secrets",
+          "date": "2026-12-03 06:54",
+          "summary": "BlackBerry’s SecuSUITE is already on an NSA list for classified systems, and Canada extended its contract through 2033.",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        }
+      ],
+      "scanned_at": "2026-12-03T13:50:08.576162"
     },
     "MU": {
       "insider_signal": {
@@ -427,33 +466,53 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-11-13T18:45:12.040928"
+      "scanned_at": "2026-12-03T13:50:09.597898"
     },
     "GOOGL": {
       "insider_signal": {
         "ticker": "GOOGL",
         "days_back": 60,
         "open_market_buys": 0,
-        "open_market_sells": 6,
-        "compensation_grants": 4,
-        "net_open_market_value": -87495.88,
-        "net_open_market_fmt": "-$87K",
+        "open_market_sells": 4,
+        "compensation_grants": 6,
+        "net_open_market_value": -576612.86,
+        "net_open_market_fmt": "-$577K",
         "largest_single_transaction": {
-          "name": "Saraci Marsida",
+          "name": "Schindler Philipp",
           "direction": "sell",
-          "dollar_value": 33948.96,
-          "dollar_fmt": "$34K",
-          "date": "2026-10-25",
-          "shares_traded": 107,
-          "price_per_share": 317.28,
+          "dollar_value": 557585.28,
+          "dollar_fmt": "$558K",
+          "date": "2026-11-25",
+          "shares_traded": 2016,
+          "price_per_share": 276.58,
           "transaction_code": ""
         },
-        "notable_transactions": [],
-        "signal_strength": "sell",
+        "notable_transactions": [
+          {
+            "name": "Schindler Philipp",
+            "direction": "sell",
+            "dollar_value": 557585.28,
+            "dollar_fmt": "$558K",
+            "date": "2026-11-25",
+            "shares_traded": 2016,
+            "price_per_share": 276.58,
+            "transaction_code": ""
+          }
+        ],
+        "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-11-13T18:45:13.787425"
+      "trump_mentions": [
+        {
+          "headline": "BB Stock Eyes Best Year Since 2003: Traders See A BlackBerry Payday In Trump’s Push To Guard US Secrets",
+          "date": "2026-12-03 06:54",
+          "summary": "BlackBerry’s SecuSUITE is already on an NSA list for classified systems, and Canada extended its contract through 2033.",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        }
+      ],
+      "scanned_at": "2026-12-03T13:50:10.952240"
     },
     "META": {
       "insider_signal": {
@@ -462,97 +521,87 @@
         "open_market_buys": 0,
         "open_market_sells": 10,
         "compensation_grants": 0,
-        "net_open_market_value": -67879094.03,
-        "net_open_market_fmt": "-$67.9M",
+        "net_open_market_value": -4285013.88,
+        "net_open_market_fmt": "-$4.3M",
         "largest_single_transaction": {
-          "name": "Zuckerberg Mark",
+          "name": "LI SUSAN J",
           "direction": "sell",
-          "dollar_value": 62071203.0,
-          "dollar_fmt": "$62.1M",
-          "date": "2026-11-04",
-          "shares_traded": 97935,
-          "price_per_share": 633.8,
+          "dollar_value": 2033707.66,
+          "dollar_fmt": "$2.0M",
+          "date": "2026-11-17",
+          "shares_traded": 3269,
+          "price_per_share": 622.1192,
           "transaction_code": ""
         },
         "notable_transactions": [
           {
-            "name": "Zuckerberg Mark",
-            "direction": "sell",
-            "dollar_value": 62071203.0,
-            "dollar_fmt": "$62.1M",
-            "date": "2026-11-04",
-            "shares_traded": 97935,
-            "price_per_share": 633.8,
-            "transaction_code": ""
-          },
-          {
             "name": "Olivan Javier",
             "direction": "sell",
-            "dollar_value": 250573.2,
-            "dollar_fmt": "$251K",
-            "date": "2026-11-02",
+            "dollar_value": 244800,
+            "dollar_fmt": "$245K",
+            "date": "2026-11-23",
             "shares_traded": 408,
-            "price_per_share": 614.15,
+            "price_per_share": 600,
             "transaction_code": ""
           },
           {
             "name": "Olivan Javier",
             "direction": "sell",
-            "dollar_value": 50360.3,
+            "dollar_value": 502200,
+            "dollar_fmt": "$502K",
+            "date": "2026-11-23",
+            "shares_traded": 837,
+            "price_per_share": 600,
+            "transaction_code": ""
+          },
+          {
+            "name": "LI SUSAN J",
+            "direction": "sell",
+            "dollar_value": 50076.8,
             "dollar_fmt": "$50K",
-            "date": "2026-11-02",
-            "shares_traded": 82,
-            "price_per_share": 614.15,
+            "date": "2026-11-17",
+            "shares_traded": 80,
+            "price_per_share": 625.96,
             "transaction_code": ""
           },
           {
-            "name": "Olivan Javier",
+            "name": "LI SUSAN J",
             "direction": "sell",
-            "dollar_value": 50360.3,
-            "dollar_fmt": "$50K",
-            "date": "2026-11-02",
-            "shares_traded": 82,
-            "price_per_share": 614.15,
+            "dollar_value": 175082.99,
+            "dollar_fmt": "$175K",
+            "date": "2026-11-17",
+            "shares_traded": 280,
+            "price_per_share": 625.2964,
             "transaction_code": ""
           },
           {
-            "name": "Olivan Javier",
+            "name": "LI SUSAN J",
             "direction": "sell",
-            "dollar_value": 580985.9,
-            "dollar_fmt": "$581K",
-            "date": "2026-11-02",
-            "shares_traded": 946,
-            "price_per_share": 614.15,
+            "dollar_value": 380721.37,
+            "dollar_fmt": "$381K",
+            "date": "2026-11-17",
+            "shares_traded": 610,
+            "price_per_share": 624.1334,
             "transaction_code": ""
           },
           {
-            "name": "Andreessen Marc L",
+            "name": "LI SUSAN J",
             "direction": "sell",
-            "dollar_value": 792125.2,
-            "dollar_fmt": "$792K",
-            "date": "2026-11-02",
-            "shares_traded": 1292,
-            "price_per_share": 613.1,
+            "dollar_value": 765825.05,
+            "dollar_fmt": "$766K",
+            "date": "2026-11-17",
+            "shares_traded": 1229,
+            "price_per_share": 623.1286,
             "transaction_code": ""
           },
           {
-            "name": "Andreessen Marc L",
+            "name": "LI SUSAN J",
             "direction": "sell",
-            "dollar_value": 1215670.32,
-            "dollar_fmt": "$1.2M",
-            "date": "2026-11-02",
-            "shares_traded": 1986,
-            "price_per_share": 612.12,
-            "transaction_code": ""
-          },
-          {
-            "name": "Andreessen Marc L",
-            "direction": "sell",
-            "dollar_value": 2793520.94,
-            "dollar_fmt": "$2.8M",
-            "date": "2026-11-02",
-            "shares_traded": 4571,
-            "price_per_share": 611.14,
+            "dollar_value": 2033707.66,
+            "dollar_fmt": "$2.0M",
+            "date": "2026-11-17",
+            "shares_traded": 3269,
+            "price_per_share": 622.1192,
             "transaction_code": ""
           }
         ],
@@ -560,54 +609,133 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-11-13T18:45:17.794460"
+      "scanned_at": "2026-12-03T13:50:12.045551"
     },
     "AMZN": {
       "insider_signal": {
         "ticker": "AMZN",
         "days_back": 60,
         "open_market_buys": 0,
-        "open_market_sells": 2,
+        "open_market_sells": 10,
         "compensation_grants": 0,
-        "net_open_market_value": -494970.0,
-        "net_open_market_fmt": "-$495K",
+        "net_open_market_value": -6064477.22,
+        "net_open_market_fmt": "-$6.1M",
         "largest_single_transaction": {
-          "name": "Herrington Douglas J",
+          "name": "Zapolsky David",
           "direction": "sell",
-          "dollar_value": 251500.0,
-          "dollar_fmt": "$252K",
-          "date": "2026-10-01",
-          "shares_traded": 1000,
-          "price_per_share": 251.5,
+          "dollar_value": 2335145.34,
+          "dollar_fmt": "$2.3M",
+          "date": "2026-11-24",
+          "shares_traded": 9258,
+          "price_per_share": 252.23,
           "transaction_code": ""
         },
         "notable_transactions": [
           {
-            "name": "Herrington Douglas J",
+            "name": "Zapolsky David",
             "direction": "sell",
-            "dollar_value": 243470.0,
-            "dollar_fmt": "$243K",
-            "date": "2026-11-02",
-            "shares_traded": 1000,
-            "price_per_share": 243.47,
+            "dollar_value": 2335145.34,
+            "dollar_fmt": "$2.3M",
+            "date": "2026-11-24",
+            "shares_traded": 9258,
+            "price_per_share": 252.23,
             "transaction_code": ""
           },
           {
-            "name": "Herrington Douglas J",
+            "name": "Garman Matthew S",
             "direction": "sell",
-            "dollar_value": 251500.0,
-            "dollar_fmt": "$252K",
-            "date": "2026-10-01",
-            "shares_traded": 1000,
-            "price_per_share": 251.5,
+            "dollar_value": 68819.52,
+            "dollar_fmt": "$69K",
+            "date": "2026-11-23",
+            "shares_traded": 264,
+            "price_per_share": 260.68,
+            "transaction_code": ""
+          },
+          {
+            "name": "Garman Matthew S",
+            "direction": "sell",
+            "dollar_value": 89224.21,
+            "dollar_fmt": "$89K",
+            "date": "2026-11-23",
+            "shares_traded": 343,
+            "price_per_share": 260.1289,
+            "transaction_code": ""
+          },
+          {
+            "name": "Garman Matthew S",
+            "direction": "sell",
+            "dollar_value": 1409998.26,
+            "dollar_fmt": "$1.4M",
+            "date": "2026-11-23",
+            "shares_traded": 5476,
+            "price_per_share": 257.4869,
+            "transaction_code": ""
+          },
+          {
+            "name": "Garman Matthew S",
+            "direction": "sell",
+            "dollar_value": 805985.65,
+            "dollar_fmt": "$806K",
+            "date": "2026-11-23",
+            "shares_traded": 3139,
+            "price_per_share": 256.7651,
+            "transaction_code": ""
+          },
+          {
+            "name": "Garman Matthew S",
+            "direction": "sell",
+            "dollar_value": 679211.83,
+            "dollar_fmt": "$679K",
+            "date": "2026-11-23",
+            "shares_traded": 2657,
+            "price_per_share": 255.6311,
+            "transaction_code": ""
+          },
+          {
+            "name": "Garman Matthew S",
+            "direction": "sell",
+            "dollar_value": 326841.17,
+            "dollar_fmt": "$327K",
+            "date": "2026-11-23",
+            "shares_traded": 1284,
+            "price_per_share": 254.5492,
+            "transaction_code": ""
+          },
+          {
+            "name": "Garman Matthew S",
+            "direction": "sell",
+            "dollar_value": 226929.58,
+            "dollar_fmt": "$227K",
+            "date": "2026-11-23",
+            "shares_traded": 895,
+            "price_per_share": 253.5526,
+            "transaction_code": ""
+          },
+          {
+            "name": "Garman Matthew S",
+            "direction": "sell",
+            "dollar_value": 111196.98,
+            "dollar_fmt": "$111K",
+            "date": "2026-11-23",
+            "shares_traded": 440,
+            "price_per_share": 252.7204,
             "transaction_code": ""
           }
         ],
-        "signal_strength": "sell",
+        "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-11-13T18:45:19.035161"
+      "trump_mentions": [
+        {
+          "headline": "BB Stock Eyes Best Year Since 2003: Traders See A BlackBerry Payday In Trump’s Push To Guard US Secrets",
+          "date": "2026-12-03 06:54",
+          "summary": "BlackBerry’s SecuSUITE is already on an NSA list for classified systems, and Canada extended its contract through 2033.",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        }
+      ],
+      "scanned_at": "2026-12-03T13:50:13.179236"
     },
     "TSLA": {
       "insider_signal": {
@@ -624,72 +752,168 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-11-13T18:45:20.089979"
+      "scanned_at": "2026-12-03T13:50:14.069324"
     },
     "LLY": {
       "insider_signal": {
         "ticker": "LLY",
         "days_back": 60,
-        "open_market_buys": 0,
-        "open_market_sells": 3,
-        "compensation_grants": 7,
-        "net_open_market_value": -10590470.96,
-        "net_open_market_fmt": "-$10.6M",
+        "open_market_buys": 10,
+        "open_market_sells": 0,
+        "compensation_grants": 0,
+        "net_open_market_value": 1964251.24,
+        "net_open_market_fmt": "+$2.0M",
         "largest_single_transaction": {
-          "name": "Hakim Anat",
-          "direction": "sell",
-          "dollar_value": 7012600.0,
-          "dollar_fmt": "$7.0M",
-          "date": "2026-11-02",
-          "shares_traded": 5000,
-          "price_per_share": 1402.52,
+          "name": "Bertozzi Carolyn R",
+          "direction": "buy",
+          "dollar_value": 254837.26,
+          "dollar_fmt": "$255K",
+          "date": "2026-11-16",
+          "shares_traded": 178,
+          "price_per_share": 1431.67,
           "transaction_code": ""
         },
         "notable_transactions": [
           {
-            "name": "Hakim Anat",
-            "direction": "sell",
-            "dollar_value": 7012600.0,
-            "dollar_fmt": "$7.0M",
-            "date": "2026-11-02",
-            "shares_traded": 5000,
-            "price_per_share": 1402.52,
+            "name": "Bertozzi Carolyn R",
+            "direction": "buy",
+            "dollar_value": 254837.26,
+            "dollar_fmt": "$255K",
+            "date": "2026-11-16",
+            "shares_traded": 178,
+            "price_per_share": 1431.67,
             "transaction_code": ""
           },
           {
-            "name": "Brown Adrienne S",
-            "direction": "sell",
-            "dollar_value": 1557876.46,
-            "dollar_fmt": "$1.6M",
-            "date": "2026-11-01",
-            "shares_traded": 1099,
-            "price_per_share": 1417.54,
+            "name": "JOHNSON KIMBERLY H",
+            "direction": "buy",
+            "dollar_value": 240520.56,
+            "dollar_fmt": "$241K",
+            "date": "2026-11-16",
+            "shares_traded": 168,
+            "price_per_share": 1431.67,
             "transaction_code": ""
           },
           {
-            "name": "Custer Kenneth L.",
-            "direction": "sell",
-            "dollar_value": 2019994.5,
-            "dollar_fmt": "$2.0M",
-            "date": "2026-11-01",
-            "shares_traded": 1425,
-            "price_per_share": 1417.54,
+            "name": "JACKSON JAMERE",
+            "direction": "buy",
+            "dollar_value": 240520.56,
+            "dollar_fmt": "$241K",
+            "date": "2026-11-16",
+            "shares_traded": 168,
+            "price_per_share": 1431.67,
+            "transaction_code": ""
+          },
+          {
+            "name": "Kaelin William G Jr",
+            "direction": "buy",
+            "dollar_value": 240520.56,
+            "dollar_fmt": "$241K",
+            "date": "2026-11-16",
+            "shares_traded": 168,
+            "price_per_share": 1431.67,
+            "transaction_code": ""
+          },
+          {
+            "name": "Baicker Katherine",
+            "direction": "buy",
+            "dollar_value": 240520.56,
+            "dollar_fmt": "$241K",
+            "date": "2026-11-16",
+            "shares_traded": 168,
+            "price_per_share": 1431.67,
+            "transaction_code": ""
+          },
+          {
+            "name": "LUCIANO JUAN R",
+            "direction": "buy",
+            "dollar_value": 240520.56,
+            "dollar_fmt": "$241K",
+            "date": "2026-11-16",
+            "shares_traded": 168,
+            "price_per_share": 1431.67,
+            "transaction_code": ""
+          },
+          {
+            "name": "Moeller Jon R",
+            "direction": "buy",
+            "dollar_value": 240520.56,
+            "dollar_fmt": "$241K",
+            "date": "2026-11-16",
+            "shares_traded": 168,
+            "price_per_share": 1431.67,
+            "transaction_code": ""
+          },
+          {
+            "name": "Fyrwald J Erik",
+            "direction": "buy",
+            "dollar_value": 240520.56,
+            "dollar_fmt": "$241K",
+            "date": "2026-11-16",
+            "shares_traded": 168,
+            "price_per_share": 1431.67,
             "transaction_code": ""
           }
         ],
-        "signal_strength": "strong_sell",
+        "signal_strength": "strong_buy",
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-11-13T18:45:21.056543"
+      "scanned_at": "2026-12-03T13:50:15.188149"
     },
     "UNH": {
       "insider_signal": {
         "ticker": "UNH",
         "days_back": 60,
         "open_market_buys": 0,
+        "open_market_sells": 1,
+        "compensation_grants": 1,
+        "net_open_market_value": -236525.78,
+        "net_open_market_fmt": "-$237K",
+        "largest_single_transaction": {
+          "name": "Noel Timothy John",
+          "direction": "sell",
+          "dollar_value": 236525.78,
+          "dollar_fmt": "$237K",
+          "date": "2026-11-11",
+          "shares_traded": 587,
+          "price_per_share": 402.94,
+          "transaction_code": ""
+        },
+        "notable_transactions": [
+          {
+            "name": "Noel Timothy John",
+            "direction": "sell",
+            "dollar_value": 236525.78,
+            "dollar_fmt": "$237K",
+            "date": "2026-11-11",
+            "shares_traded": 587,
+            "price_per_share": 402.94,
+            "transaction_code": ""
+          }
+        ],
+        "signal_strength": "sell",
+        "error": null
+      },
+      "trump_mentions": [
+        {
+          "headline": "Elizabeth Warren Warns Trump-Era Mergers Are Leaving Americans With Fewer Options, Higher Prices: ‘Choice Is Becoming an Illusion’",
+          "date": "2026-12-01 04:04",
+          "summary": "Elizabeth Warren said corporate giants have swallowed their rivals under President Donald Trump.",
+          "source": "Benzinga",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        }
+      ],
+      "scanned_at": "2026-12-03T13:50:16.010841"
+    },
+    "JPM": {
+      "insider_signal": {
+        "ticker": "JPM",
+        "days_back": 60,
+        "open_market_buys": 0,
         "open_market_sells": 0,
-        "compensation_grants": 10,
+        "compensation_grants": 4,
         "net_open_market_value": 0.0,
         "net_open_market_fmt": "+$0",
         "largest_single_transaction": null,
@@ -698,65 +922,38 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-11-13T18:45:22.014227"
-    },
-    "JPM": {
-      "insider_signal": {
-        "ticker": "JPM",
-        "days_back": 60,
-        "open_market_buys": 4,
-        "open_market_sells": 0,
-        "compensation_grants": 1,
-        "net_open_market_value": 181294.84,
-        "net_open_market_fmt": "+$181K",
-        "largest_single_transaction": {
-          "name": "BURKE STEPHEN B",
-          "direction": "buy",
-          "dollar_value": 56241.1,
-          "dollar_fmt": "$56K",
-          "date": "2026-09-30",
-          "shares_traded": 170,
-          "price_per_share": 330.83,
-          "transaction_code": ""
-        },
-        "notable_transactions": [
-          {
-            "name": "BURKE STEPHEN B",
-            "direction": "buy",
-            "dollar_value": 56241.1,
-            "dollar_fmt": "$56K",
-            "date": "2026-09-30",
-            "shares_traded": 170,
-            "price_per_share": 330.83,
-            "transaction_code": ""
-          }
-        ],
-        "signal_strength": "strong_buy",
-        "error": null
-      },
-      "trump_mentions": [],
-      "scanned_at": "2026-11-13T18:45:23.055900"
+      "scanned_at": "2026-12-03T13:50:16.797766"
     },
     "GS": {
       "insider_signal": {
         "ticker": "GS",
         "days_back": 60,
         "open_market_buys": 0,
-        "open_market_sells": 8,
-        "compensation_grants": 2,
-        "net_open_market_value": -29214846.67,
-        "net_open_market_fmt": "-$29.2M",
+        "open_market_sells": 9,
+        "compensation_grants": 1,
+        "net_open_market_value": -11401696.57,
+        "net_open_market_fmt": "-$11.4M",
         "largest_single_transaction": {
-          "name": "COLEMAN DENIS P.",
+          "name": "SOLOMON DAVID M",
           "direction": "sell",
-          "dollar_value": 18056846.7,
-          "dollar_fmt": "$18.1M",
-          "date": "2026-10-23",
-          "shares_traded": 20259,
-          "price_per_share": 891.3,
+          "dollar_value": 8358933.26,
+          "dollar_fmt": "$8.4M",
+          "date": "2026-10-27",
+          "shares_traded": 9181,
+          "price_per_share": 910.46,
           "transaction_code": ""
         },
         "notable_transactions": [
+          {
+            "name": "LESLIE ERICKA T",
+            "direction": "sell",
+            "dollar_value": 226626.12,
+            "dollar_fmt": "$227K",
+            "date": "2026-11-27",
+            "shares_traded": 279,
+            "price_per_share": 812.28,
+            "transaction_code": ""
+          },
           {
             "name": "LESLIE ERICKA T",
             "direction": "sell",
@@ -806,15 +1003,101 @@
             "shares_traded": 9181,
             "price_per_share": 910.46,
             "transaction_code": ""
+          }
+        ],
+        "signal_strength": "strong_sell",
+        "error": null
+      },
+      "trump_mentions": [
+        {
+          "headline": "Evan Greenberg, Chubb Chairman and Chief Executive Officer, to Participate in a Fireside Chat with John Waldron, President and Chief Operating Officer of Goldman Sachs, at the Goldman Sachs U.S. Financial Services Conference on December 8, 2026",
+          "date": "2026-12-02 21:15",
+          "summary": "Chubb Limited (NYSE: CB) today announces that Evan Greenberg, Chairman and Chief Executive Officer, is scheduled to participate in a fireside chat with John Waldron, President and Chief Operating Offi",
+          "source": "Yahoo",
+          "keyword_matched": "president",
+          "sentiment_hint": "neutral"
+        }
+      ],
+      "scanned_at": "2026-12-03T13:50:17.613766"
+    },
+    "XOM": {
+      "insider_signal": {
+        "ticker": "XOM",
+        "days_back": 60,
+        "open_market_buys": 0,
+        "open_market_sells": 8,
+        "compensation_grants": 2,
+        "net_open_market_value": -3355395.66,
+        "net_open_market_fmt": "-$3.4M",
+        "largest_single_transaction": {
+          "name": "Crocker Matthew Richard",
+          "direction": "sell",
+          "dollar_value": 1234087.21,
+          "dollar_fmt": "$1.2M",
+          "date": "2026-11-29",
+          "shares_traded": 7693,
+          "price_per_share": 160.4169,
+          "transaction_code": ""
+        },
+        "notable_transactions": [
+          {
+            "name": "Buchanan Susan Elaine",
+            "direction": "sell",
+            "dollar_value": 128975.19,
+            "dollar_fmt": "$129K",
+            "date": "2026-11-29",
+            "shares_traded": 804,
+            "price_per_share": 160.4169,
+            "transaction_code": ""
           },
           {
-            "name": "COLEMAN DENIS P.",
+            "name": "Crocker Matthew Richard",
             "direction": "sell",
-            "dollar_value": 18056846.7,
-            "dollar_fmt": "$18.1M",
-            "date": "2026-10-23",
-            "shares_traded": 20259,
-            "price_per_share": 891.3,
+            "dollar_value": 1234087.21,
+            "dollar_fmt": "$1.2M",
+            "date": "2026-11-29",
+            "shares_traded": 7693,
+            "price_per_share": 160.4169,
+            "transaction_code": ""
+          },
+          {
+            "name": "Buchanan Susan Elaine",
+            "direction": "sell",
+            "dollar_value": 52069.94,
+            "dollar_fmt": "$52K",
+            "date": "2026-11-26",
+            "shares_traded": 329,
+            "price_per_share": 158.2673,
+            "transaction_code": ""
+          },
+          {
+            "name": "Gjervik Staale",
+            "direction": "sell",
+            "dollar_value": 601099.21,
+            "dollar_fmt": "$601K",
+            "date": "2026-11-26",
+            "shares_traded": 3798,
+            "price_per_share": 158.2673,
+            "transaction_code": ""
+          },
+          {
+            "name": "Crocker Matthew Richard",
+            "direction": "sell",
+            "dollar_value": 554885.15,
+            "dollar_fmt": "$555K",
+            "date": "2026-11-26",
+            "shares_traded": 3506,
+            "price_per_share": 158.2673,
+            "transaction_code": ""
+          },
+          {
+            "name": "Talley Darrin L",
+            "direction": "sell",
+            "dollar_value": 772344.42,
+            "dollar_fmt": "$772K",
+            "date": "2026-11-26",
+            "shares_traded": 4880,
+            "price_per_share": 158.2673,
             "transaction_code": ""
           }
         ],
@@ -822,145 +1105,104 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-11-13T18:45:24.016469"
-    },
-    "XOM": {
-      "insider_signal": {
-        "ticker": "XOM",
-        "days_back": 60,
-        "open_market_buys": 0,
-        "open_market_sells": 0,
-        "compensation_grants": 0,
-        "net_open_market_value": 0.0,
-        "net_open_market_fmt": "+$0",
-        "largest_single_transaction": null,
-        "notable_transactions": [],
-        "signal_strength": "neutral",
-        "error": null
-      },
-      "trump_mentions": [
-        {
-          "headline": "Gavin Newsom Calls Trump ‘Wholly Owned Subsidiary of Big Oil’ as Iran Tensions Rattle Oil Markets: Says President’s ‘Head Is Stuck in Sand Soaked With Oil’",
-          "date": "2026-11-13 03:02",
-          "summary": "Newsom attacks Trump&#39;s Big Oil ties and fossil-fuel policies; GasBuddy analyst warns Iran tensions may lift oil markets as gas prices fall.",
-          "source": "Benzinga",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "headline": "Trump Says “We Don’t Need a Deal With Iran.” Good News for Exxon and Chevron",
-          "date": "2026-11-12 22:19",
-          "summary": "Key TakeawaysBrent crude settled 3% higher at almost $96 a barrel on Thursday after President Trump wrote that the U. S.",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "positive"
-        }
-      ],
-      "scanned_at": "2026-11-13T18:45:25.189549"
+      "scanned_at": "2026-12-03T13:50:18.390783"
     },
     "CVX": {
       "insider_signal": {
         "ticker": "CVX",
         "days_back": 60,
         "open_market_buys": 3,
-        "open_market_sells": 3,
-        "compensation_grants": 4,
-        "net_open_market_value": -7283367.89,
-        "net_open_market_fmt": "-$7.3M",
+        "open_market_sells": 4,
+        "compensation_grants": 3,
+        "net_open_market_value": -12421448.64,
+        "net_open_market_fmt": "-$12.4M",
         "largest_single_transaction": {
-          "name": "Pate R. Hewitt",
+          "name": "NELSON MARK A",
           "direction": "sell",
-          "dollar_value": 9224777.1,
-          "dollar_fmt": "$9.2M",
-          "date": "2026-10-20",
-          "shares_traded": 40700,
-          "price_per_share": 226.653,
+          "dollar_value": 17237771.46,
+          "dollar_fmt": "$17.2M",
+          "date": "2026-11-10",
+          "shares_traded": 81900,
+          "price_per_share": 210.4734,
           "transaction_code": ""
         },
         "notable_transactions": [
           {
-            "name": "GUSTAVSON JEFF B",
-            "direction": "sell",
-            "dollar_value": 5638275.26,
-            "dollar_fmt": "$5.6M",
-            "date": "2026-11-02",
-            "shares_traded": 24439,
-            "price_per_share": 230.7081,
-            "transaction_code": ""
-          },
-          {
-            "name": "GUSTAVSON JEFF B",
-            "direction": "buy",
-            "dollar_value": 1721772.0,
-            "dollar_fmt": "$1.7M",
-            "date": "2026-11-02",
-            "shares_traded": 15600,
-            "price_per_share": 110.37,
-            "transaction_code": ""
-          },
-          {
-            "name": "GUSTAVSON JEFF B",
-            "direction": "buy",
-            "dollar_value": 998895.39,
-            "dollar_fmt": "$999K",
-            "date": "2026-11-02",
-            "shares_traded": 8839,
-            "price_per_share": 113.01,
-            "transaction_code": ""
-          },
-          {
             "name": "Pate R. Hewitt",
             "direction": "sell",
-            "dollar_value": 9224777.1,
-            "dollar_fmt": "$9.2M",
-            "date": "2026-10-20",
-            "shares_traded": 40700,
-            "price_per_share": 226.653,
+            "dollar_value": 985350.9,
+            "dollar_fmt": "$985K",
+            "date": "2026-11-23",
+            "shares_traded": 4790,
+            "price_per_share": 205.71,
             "transaction_code": ""
           },
           {
-            "name": "Pate R. Hewitt",
+            "name": "Booth Thomas Ryder",
+            "direction": "sell",
+            "dollar_value": 1272822.0,
+            "dollar_fmt": "$1.3M",
+            "date": "2026-11-11",
+            "shares_traded": 6000,
+            "price_per_share": 212.137,
+            "transaction_code": ""
+          },
+          {
+            "name": "Booth Thomas Ryder",
             "direction": "buy",
-            "dollar_value": 5400483.0,
-            "dollar_fmt": "$5.4M",
-            "date": "2026-10-20",
-            "shares_traded": 40700,
+            "dollar_value": 796140.0,
+            "dollar_fmt": "$796K",
+            "date": "2026-11-11",
+            "shares_traded": 6000,
             "price_per_share": 132.69,
             "transaction_code": ""
           },
           {
-            "name": "Pate R. Hewitt",
+            "name": "NELSON MARK A",
             "direction": "sell",
-            "dollar_value": 541465.92,
-            "dollar_fmt": "$541K",
-            "date": "2026-10-19",
-            "shares_traded": 2400,
-            "price_per_share": 225.6108,
+            "dollar_value": 6335532.28,
+            "dollar_fmt": "$6.3M",
+            "date": "2026-11-10",
+            "shares_traded": 30100,
+            "price_per_share": 210.4828,
+            "transaction_code": ""
+          },
+          {
+            "name": "NELSON MARK A",
+            "direction": "buy",
+            "dollar_value": 5390308.0,
+            "dollar_fmt": "$5.4M",
+            "date": "2026-11-10",
+            "shares_traded": 30100,
+            "price_per_share": 179.08,
+            "transaction_code": ""
+          },
+          {
+            "name": "NELSON MARK A",
+            "direction": "sell",
+            "dollar_value": 17237771.46,
+            "dollar_fmt": "$17.2M",
+            "date": "2026-11-10",
+            "shares_traded": 81900,
+            "price_per_share": 210.4734,
+            "transaction_code": ""
+          },
+          {
+            "name": "NELSON MARK A",
+            "direction": "buy",
+            "dollar_value": 7223580.0,
+            "dollar_fmt": "$7.2M",
+            "date": "2026-11-10",
+            "shares_traded": 81900,
+            "price_per_share": 88.2,
             "transaction_code": ""
           }
         ],
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "Gavin Newsom Calls Trump ‘Wholly Owned Subsidiary of Big Oil’ as Iran Tensions Rattle Oil Markets: Says President’s ‘Head Is Stuck in Sand Soaked With Oil’",
-          "date": "2026-11-13 03:02",
-          "summary": "Newsom attacks Trump&#39;s Big Oil ties and fossil-fuel policies; GasBuddy analyst warns Iran tensions may lift oil markets as gas prices fall.",
-          "source": "Benzinga",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "headline": "Trump Says “We Don’t Need a Deal With Iran.” Good News for Exxon and Chevron",
-          "date": "2026-11-12 22:19",
-          "summary": "Key TakeawaysBrent crude settled 3% higher at almost $96 a barrel on Thursday after President Trump wrote that the U. S.",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "positive"
-        }
-      ],
-      "scanned_at": "2026-11-13T18:45:26.189523"
+      "trump_mentions": [],
+      "scanned_at": "2026-12-03T13:50:19.335115"
     },
     "CAT": {
       "insider_signal": {
@@ -969,8 +1211,8 @@
         "open_market_buys": 10,
         "open_market_sells": 0,
         "compensation_grants": 0,
-        "net_open_market_value": 731285.81,
-        "net_open_market_fmt": "+$731K",
+        "net_open_market_value": 907078.4,
+        "net_open_market_fmt": "+$907K",
         "largest_single_transaction": {
           "name": "Fish James C Jr",
           "direction": "buy",
@@ -982,6 +1224,16 @@
           "transaction_code": ""
         },
         "notable_transactions": [
+          {
+            "name": "MacLennan David",
+            "direction": "buy",
+            "dollar_value": 208635.0,
+            "dollar_fmt": "$209K",
+            "date": "2026-11-12",
+            "shares_traded": 350,
+            "price_per_share": 596.1,
+            "transaction_code": ""
+          },
           {
             "name": "Fish James C Jr",
             "direction": "buy",
@@ -997,17 +1249,17 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-11-13T18:45:27.149416"
+      "scanned_at": "2026-12-03T13:50:20.229065"
     },
     "GE": {
       "insider_signal": {
         "ticker": "GE",
         "days_back": 60,
-        "open_market_buys": 4,
-        "open_market_sells": 2,
-        "compensation_grants": 1,
-        "net_open_market_value": -4057782.56,
-        "net_open_market_fmt": "-$4.1M",
+        "open_market_buys": 2,
+        "open_market_sells": 5,
+        "compensation_grants": 2,
+        "net_open_market_value": -7319079.41,
+        "net_open_market_fmt": "-$7.3M",
         "largest_single_transaction": {
           "name": "Giglietti Robert M.",
           "direction": "sell",
@@ -1019,6 +1271,46 @@
           "transaction_code": ""
         },
         "notable_transactions": [
+          {
+            "name": "Procacci Riccardo",
+            "direction": "sell",
+            "dollar_value": 657151.32,
+            "dollar_fmt": "$657K",
+            "date": "2026-11-17",
+            "shares_traded": 2023,
+            "price_per_share": 324.84,
+            "transaction_code": ""
+          },
+          {
+            "name": "Procacci Riccardo",
+            "direction": "buy",
+            "dollar_value": 182090.23,
+            "dollar_fmt": "$182K",
+            "date": "2026-11-17",
+            "shares_traded": 2023,
+            "price_per_share": 90.01,
+            "transaction_code": ""
+          },
+          {
+            "name": "CULP H LAWRENCE JR",
+            "direction": "sell",
+            "dollar_value": 2469007.25,
+            "dollar_fmt": "$2.5M",
+            "date": "2026-11-11",
+            "shares_traded": 7321,
+            "price_per_share": 337.25,
+            "transaction_code": ""
+          },
+          {
+            "name": "CULP H LAWRENCE JR",
+            "direction": "sell",
+            "dollar_value": 229698.91,
+            "dollar_fmt": "$230K",
+            "date": "2026-11-11",
+            "shares_traded": 679,
+            "price_per_share": 338.29,
+            "transaction_code": ""
+          },
           {
             "name": "Giglietti Robert M.",
             "direction": "sell",
@@ -1055,15 +1347,23 @@
       },
       "trump_mentions": [
         {
-          "headline": "Trump Wants $350 Billion for the Military “IMMEDIATELY”",
-          "date": "2026-11-13 16:28",
-          "summary": "Defense stocks sank even as the president demanded a Senate rush on a massive military package. With the votes looking short and a Dec. 11 funding cliff ahead, the real money for contractors may be hi",
+          "headline": "Tariffs Could Reshape Embraer Stock And The Aircraft Names Investors Follow",
+          "date": "2026-12-02 16:17",
+          "summary": "Trade policy is suddenly front and center again, with fresh U.S. tariff proposals reaching from Chinese factories to Brazilian regional jets and reshaping how airlines and lessors think about fleet co",
           "source": "Yahoo",
-          "keyword_matched": "trump",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "headline": "Willis Lease Finance Corporation Welcomes Manish Dighe as Senior Vice President, Head of MRO Materials",
+          "date": "2026-12-01 11:30",
+          "summary": "COCONUT CREEK, Fla., Dec. 01, 2026 (GLOBE NEWSWIRE) -- Willis Lease Finance Corporation (NASDAQ: WLFC) (\"WLFC\" or the \"Company\"), the leading lessor of commercial aircraft engines and global provider ",
+          "source": "Yahoo",
+          "keyword_matched": "president",
           "sentiment_hint": "neutral"
         }
       ],
-      "scanned_at": "2026-11-13T18:45:28.208422"
+      "scanned_at": "2026-12-03T13:50:21.035378"
     },
     "WMT": {
       "insider_signal": {
@@ -1072,106 +1372,173 @@
         "open_market_buys": 0,
         "open_market_sells": 10,
         "compensation_grants": 0,
-        "net_open_market_value": -22953304.93,
-        "net_open_market_fmt": "-$23.0M",
+        "net_open_market_value": -9846883.75,
+        "net_open_market_fmt": "-$9.8M",
         "largest_single_transaction": {
           "name": "Kumar Suresh",
           "direction": "sell",
-          "dollar_value": 20494997.82,
-          "dollar_fmt": "$20.5M",
-          "date": "2026-10-30",
-          "shares_traded": 166342,
-          "price_per_share": 123.21,
+          "dollar_value": 4386718.48,
+          "dollar_fmt": "$4.4M",
+          "date": "2026-11-27",
+          "shares_traded": 33268,
+          "price_per_share": 131.86,
           "transaction_code": ""
         },
         "notable_transactions": [
           {
-            "name": "Bartlett Daniel J",
-            "direction": "sell",
-            "dollar_value": 416607.11,
-            "dollar_fmt": "$417K",
-            "date": "2026-11-02",
-            "shares_traded": 3346,
-            "price_per_share": 124.509,
-            "transaction_code": ""
-          },
-          {
             "name": "Kumar Suresh",
             "direction": "sell",
-            "dollar_value": 20494997.82,
-            "dollar_fmt": "$20.5M",
-            "date": "2026-10-30",
-            "shares_traded": 166342,
-            "price_per_share": 123.21,
+            "dollar_value": 4386718.48,
+            "dollar_fmt": "$4.4M",
+            "date": "2026-11-27",
+            "shares_traded": 33268,
+            "price_per_share": 131.86,
             "transaction_code": ""
           },
           {
-            "name": "Nicholas Christopher James",
+            "name": "Milum Dwayne M",
             "direction": "sell",
-            "dollar_value": 157229.02,
-            "dollar_fmt": "$157K",
-            "date": "2026-10-15",
-            "shares_traded": 1300,
-            "price_per_share": 120.9454,
+            "dollar_value": 248825.64,
+            "dollar_fmt": "$249K",
+            "date": "2026-11-24",
+            "shares_traded": 1886,
+            "price_per_share": 131.933,
             "transaction_code": ""
           },
           {
-            "name": "Nicholas Christopher James",
+            "name": "Milum Dwayne M",
             "direction": "sell",
-            "dollar_value": 192522.24,
-            "dollar_fmt": "$193K",
-            "date": "2026-10-15",
-            "shares_traded": 1600,
-            "price_per_share": 120.3264,
-            "transaction_code": ""
-          },
-          {
-            "name": "Furner John R.",
-            "direction": "sell",
-            "dollar_value": 729906.92,
-            "dollar_fmt": "$730K",
-            "date": "2026-10-15",
-            "shares_traded": 6036,
-            "price_per_share": 120.9256,
+            "dollar_value": 750771.12,
+            "dollar_fmt": "$751K",
+            "date": "2026-11-23",
+            "shares_traded": 5808,
+            "price_per_share": 129.265,
             "transaction_code": ""
           },
           {
             "name": "Furner John R.",
             "direction": "sell",
-            "dollar_value": 852994.56,
-            "dollar_fmt": "$853K",
-            "date": "2026-10-15",
-            "shares_traded": 7089,
-            "price_per_share": 120.3265,
+            "dollar_value": 754291.03,
+            "dollar_fmt": "$754K",
+            "date": "2026-11-20",
+            "shares_traded": 5835,
+            "price_per_share": 129.2701,
+            "transaction_code": ""
+          },
+          {
+            "name": "Furner John R.",
+            "direction": "sell",
+            "dollar_value": 886456.38,
+            "dollar_fmt": "$886K",
+            "date": "2026-11-20",
+            "shares_traded": 6890,
+            "price_per_share": 128.6584,
+            "transaction_code": ""
+          },
+          {
+            "name": "Furner John R.",
+            "direction": "sell",
+            "dollar_value": 50997.0,
+            "dollar_fmt": "$51K",
+            "date": "2026-11-20",
+            "shares_traded": 400,
+            "price_per_share": 127.4925,
+            "transaction_code": ""
+          },
+          {
+            "name": "Nicholas Christopher James",
+            "direction": "sell",
+            "dollar_value": 87635.24,
+            "dollar_fmt": "$88K",
+            "date": "2026-11-19",
+            "shares_traded": 700,
+            "price_per_share": 125.1932,
+            "transaction_code": ""
+          },
+          {
+            "name": "Nicholas Christopher James",
+            "direction": "sell",
+            "dollar_value": 262974.36,
+            "dollar_fmt": "$263K",
+            "date": "2026-11-19",
+            "shares_traded": 2110,
+            "price_per_share": 124.6324,
+            "transaction_code": ""
+          },
+          {
+            "name": "Bartlett Daniel J",
+            "direction": "sell",
+            "dollar_value": 2407104.0,
+            "dollar_fmt": "$2.4M",
+            "date": "2026-11-19",
+            "shares_traded": 18900,
+            "price_per_share": 127.36,
             "transaction_code": ""
           }
         ],
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-11-13T18:45:29.169293"
+      "trump_mentions": [
+        {
+          "headline": "Trump Says “Don’t Let the Dummies Fool You” on Tariffs. Walmart Gets Until February",
+          "date": "2026-12-02 14:44",
+          "summary": "Key TakeawaysPresident Trump defended his tariffs on Dec. 1, but the new duties on 14 economies probably can’t take effect before February.",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "headline": "Roth cuts Target to Sell, says tariff refunds overstate earnings",
+          "date": "2026-12-02 13:57",
+          "summary": "Investing.com -- Roth Capital downgraded Target to Sell and kept its $142 price target on the stock in a note on Wednesday, saying the retailer faces considerable risks heading into fiscal 2027 despit",
+          "source": "Yahoo",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "negative"
+        }
+      ],
+      "scanned_at": "2026-12-03T13:50:21.900507"
     },
     "COST": {
       "insider_signal": {
         "ticker": "COST",
         "days_back": 60,
         "open_market_buys": 0,
-        "open_market_sells": 10,
-        "compensation_grants": 0,
-        "net_open_market_value": -4096258.83,
-        "net_open_market_fmt": "-$4.1M",
+        "open_market_sells": 9,
+        "compensation_grants": 1,
+        "net_open_market_value": -3665429.14,
+        "net_open_market_fmt": "-$3.7M",
         "largest_single_transaction": {
-          "name": "Sullivan John Christopher",
+          "name": "Jones Teresa A.",
           "direction": "sell",
-          "dollar_value": 992754.75,
-          "dollar_fmt": "$993K",
-          "date": "2026-10-22",
-          "shares_traded": 975,
-          "price_per_share": 1018.21,
+          "dollar_value": 975557.7,
+          "dollar_fmt": "$976K",
+          "date": "2026-11-11",
+          "shares_traded": 900,
+          "price_per_share": 1083.953,
           "transaction_code": ""
         },
         "notable_transactions": [
+          {
+            "name": "George Sarah Catherine",
+            "direction": "sell",
+            "dollar_value": 828583.56,
+            "dollar_fmt": "$829K",
+            "date": "2026-11-12",
+            "shares_traded": 756,
+            "price_per_share": 1096.01,
+            "transaction_code": ""
+          },
+          {
+            "name": "Jones Teresa A.",
+            "direction": "sell",
+            "dollar_value": 975557.7,
+            "dollar_fmt": "$976K",
+            "date": "2026-11-11",
+            "shares_traded": 900,
+            "price_per_share": 1083.953,
+            "transaction_code": ""
+          },
           {
             "name": "Self Adam Webb",
             "direction": "sell",
@@ -1221,79 +1588,40 @@
             "shares_traded": 732,
             "price_per_share": 1018.21,
             "transaction_code": ""
-          },
-          {
-            "name": "Sullivan John Christopher",
-            "direction": "sell",
-            "dollar_value": 992754.75,
-            "dollar_fmt": "$993K",
-            "date": "2026-10-22",
-            "shares_traded": 975,
-            "price_per_share": 1018.21,
-            "transaction_code": ""
-          },
-          {
-            "name": "Sullivan John Christopher",
-            "direction": "sell",
-            "dollar_value": 658781.87,
-            "dollar_fmt": "$659K",
-            "date": "2026-10-22",
-            "shares_traded": 647,
-            "price_per_share": 1018.21,
-            "transaction_code": ""
-          },
-          {
-            "name": "Sullivan John Christopher",
-            "direction": "sell",
-            "dollar_value": 583434.33,
-            "dollar_fmt": "$583K",
-            "date": "2026-10-22",
-            "shares_traded": 573,
-            "price_per_share": 1018.21,
-            "transaction_code": ""
           }
         ],
         "signal_strength": "strong_sell",
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-11-13T18:45:30.186600"
+      "scanned_at": "2026-12-03T13:50:22.702426"
     },
     "FCX": {
       "insider_signal": {
         "ticker": "FCX",
         "days_back": 60,
-        "open_market_buys": 2,
+        "open_market_buys": 0,
         "open_market_sells": 0,
-        "compensation_grants": 0,
-        "net_open_market_value": 54320.0,
-        "net_open_market_fmt": "+$54K",
-        "largest_single_transaction": {
-          "name": "GRANT HUGH",
-          "direction": "buy",
-          "dollar_value": 33740,
-          "dollar_fmt": "$34K",
-          "date": "2026-10-01",
-          "shares_traded": 482,
-          "price_per_share": 70,
-          "transaction_code": ""
-        },
+        "compensation_grants": 1,
+        "net_open_market_value": 0.0,
+        "net_open_market_fmt": "+$0",
+        "largest_single_transaction": null,
         "notable_transactions": [],
-        "signal_strength": "buy",
+        "signal_strength": "neutral",
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-11-13T18:45:31.437031"
+      "scanned_at": "2026-12-03T13:50:23.512120"
     },
     "NEE": {
       "insider_signal": {
         "ticker": "NEE",
         "days_back": 60,
-        "open_market_buys": 4,
-        "open_market_sells": 2,
+        "open_market_buys": 0,
+        "open_market_sells": 4,
         "compensation_grants": 2,
-        "net_open_market_value": -663081.33,
-        "net_open_market_fmt": "-$663K",
+        "net_open_market_value": -752396.05,
+        "net_open_market_fmt": "-$752K",
         "largest_single_transaction": {
           "name": "Dunne Michael",
           "direction": "sell",
@@ -1329,25 +1657,54 @@
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-11-13T18:45:33.199954"
+      "trump_mentions": [
+        {
+          "headline": "Trump Calls Permitting Reform “a Big Deal.” That’s Great News for GE Vernova",
+          "date": "2026-12-03 09:19",
+          "summary": "Key TakeawaysCongress passed the Bipartisan American Affordability and Jobs Act on Dec. 1, speeding up permitting and making data centers pay for their own power.",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        }
+      ],
+      "scanned_at": "2026-12-03T13:50:24.300091"
     },
     "PLD": {
       "insider_signal": {
         "ticker": "PLD",
         "days_back": 60,
-        "open_market_buys": 0,
-        "open_market_sells": 0,
-        "compensation_grants": 10,
-        "net_open_market_value": 0.0,
-        "net_open_market_fmt": "+$0",
-        "largest_single_transaction": null,
-        "notable_transactions": [],
-        "signal_strength": "neutral",
+        "open_market_buys": 1,
+        "open_market_sells": 1,
+        "compensation_grants": 2,
+        "net_open_market_value": 571988.65,
+        "net_open_market_fmt": "+$572K",
+        "largest_single_transaction": {
+          "name": "KELLY ALFRED F JR",
+          "direction": "buy",
+          "dollar_value": 587349.6,
+          "dollar_fmt": "$587K",
+          "date": "2026-11-18",
+          "shares_traded": 4700,
+          "price_per_share": 124.968,
+          "transaction_code": ""
+        },
+        "notable_transactions": [
+          {
+            "name": "KELLY ALFRED F JR",
+            "direction": "buy",
+            "dollar_value": 587349.6,
+            "dollar_fmt": "$587K",
+            "date": "2026-11-18",
+            "shares_traded": 4700,
+            "price_per_share": 124.968,
+            "transaction_code": ""
+          }
+        ],
+        "signal_strength": "strong_buy",
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-11-13T18:45:34.117989"
+      "scanned_at": "2026-12-03T13:50:25.088081"
     }
   }
 }
