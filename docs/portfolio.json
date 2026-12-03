@@ -4,7 +4,7 @@
     "current_day": 1,
     "total_days": 90,
     "active": true,
-    "last_updated": "2026-12-03T15:27:11.813331+00:00"
+    "last_updated": "2026-12-03T16:05:41.636638+00:00"
   },
   "cash": 5000.0,
   "initial_capital": 5000.0,
@@ -260,6 +260,7 @@
     }
   },
   "last_run_dates": {
-    "morning_session": "2026-12-03"
+    "morning_session": "2026-12-03",
+    "midcap_scan": "2026-12-03"
   }
 }
