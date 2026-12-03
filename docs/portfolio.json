@@ -1,10 +1,10 @@
 {
   "session": {
     "start_date": "2026-12-03",
-    "current_day": 1,
+    "current_day": 2,
     "total_days": 90,
     "active": true,
-    "last_updated": "2026-12-03T16:05:41.636638+00:00"
+    "last_updated": "2026-12-03T19:29:19.760252+00:00"
   },
   "cash": 5000.0,
   "initial_capital": 5000.0,
@@ -19,15 +19,20 @@
     "sharpe": null,
     "sortino": null,
     "calmar": null,
-    "max_drawdown_pct": null,
+    "max_drawdown_pct": 0.0,
     "spy_start_price": 736.26,
-    "spy_current_price": null,
-    "benchmark_return_pct": null
+    "spy_current_price": 738.24,
+    "benchmark_return_pct": 0.27
   },
   "positions": {},
   "open_orders": [],
   "trade_history": [],
   "equity_curve": [
+    {
+      "day": 1,
+      "date": "2026-12-03",
+      "equity": 5000.0
+    },
     {
       "day": 1,
       "date": "2026-12-03",
@@ -48,29 +53,47 @@
     "cash": 5000.0,
     "equity": 5000.0
   },
-  "spy_equity_curve": [],
-  "midcap_equity_curve": [],
-  "penny_equity_curve": [],
+  "spy_equity_curve": [
+    {
+      "day": 1,
+      "date": "2026-12-03",
+      "equity": 5013.45
+    }
+  ],
+  "midcap_equity_curve": [
+    {
+      "day": 1,
+      "date": "2026-12-03",
+      "equity": 5000.0
+    }
+  ],
+  "penny_equity_curve": [
+    {
+      "day": 1,
+      "date": "2026-12-03",
+      "equity": 5000.0
+    }
+  ],
   "benchmark_indices": {
     "SPY": {
       "start_price": 736.26,
-      "current_price": null,
-      "return_pct": null
+      "current_price": 738.24,
+      "return_pct": 0.27
     },
     "QQQ": {
       "start_price": 669.1,
-      "current_price": null,
-      "return_pct": null
+      "current_price": 670.88,
+      "return_pct": 0.27
     },
     "IWM": {
       "start_price": 275.9,
-      "current_price": null,
-      "return_pct": null
+      "current_price": 276.28,
+      "return_pct": 0.14
     },
     "GLD": {
       "start_price": 345.21,
-      "current_price": null,
-      "return_pct": null
+      "current_price": 344.3,
+      "return_pct": -0.26
     }
   },
   "sector_strength": {
@@ -261,6 +284,8 @@
   },
   "last_run_dates": {
     "morning_session": "2026-12-03",
-    "midcap_scan": "2026-12-03"
-  }
+    "midcap_scan": "2026-12-03",
+    "eod_session": "2026-12-03"
+  },
+  "agent_tracker": {}
 }
