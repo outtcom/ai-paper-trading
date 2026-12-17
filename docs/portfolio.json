@@ -1,10 +1,10 @@
 {
   "session": {
     "start_date": "2026-12-03",
-    "current_day": 4,
+    "current_day": 5,
     "total_days": 90,
     "active": true,
-    "last_updated": "2026-12-16T23:59:25.785695+00:00"
+    "last_updated": "2026-12-17T21:59:57.494715+00:00"
   },
   "cash": 5000.0,
   "initial_capital": 5000.0,
@@ -21,8 +21,8 @@
     "calmar": null,
     "max_drawdown_pct": 0.0,
     "spy_start_price": 736.26,
-    "spy_current_price": 696.15,
-    "benchmark_return_pct": -5.45
+    "spy_current_price": 719.14,
+    "benchmark_return_pct": -2.33
   },
   "positions": {},
   "open_orders": [],
@@ -46,6 +46,11 @@
     {
       "day": 3,
       "date": "2026-12-16",
+      "equity": 5000.0
+    },
+    {
+      "day": 4,
+      "date": "2026-12-17",
       "equity": 5000.0
     }
   ],
@@ -78,6 +83,11 @@
       "day": 3,
       "date": "2026-12-16",
       "equity": 4727.61
+    },
+    {
+      "day": 4,
+      "date": "2026-12-17",
+      "equity": 4883.74
     }
   ],
   "midcap_equity_curve": [
@@ -94,6 +104,11 @@
     {
       "day": 3,
       "date": "2026-12-16",
+      "equity": 5000.0
+    },
+    {
+      "day": 4,
+      "date": "2026-12-17",
       "equity": 5000.0
     }
   ],
@@ -112,28 +127,33 @@
       "day": 3,
       "date": "2026-12-16",
       "equity": 5000.0
+    },
+    {
+      "day": 4,
+      "date": "2026-12-17",
+      "equity": 5000.0
     }
   ],
   "benchmark_indices": {
     "SPY": {
       "start_price": 736.26,
-      "current_price": 696.15,
-      "return_pct": -5.45
+      "current_price": 719.14,
+      "return_pct": -2.33
     },
     "QQQ": {
       "start_price": 669.1,
-      "current_price": 638.94,
-      "return_pct": -4.51
+      "current_price": 667.39,
+      "return_pct": -0.26
     },
     "IWM": {
       "start_price": 275.9,
-      "current_price": 258.54,
-      "return_pct": -6.29
+      "current_price": 264.92,
+      "return_pct": -3.98
     },
     "GLD": {
       "start_price": 345.21,
-      "current_price": 335.09,
-      "return_pct": -2.93
+      "current_price": 339.19,
+      "return_pct": -1.74
     }
   },
   "sector_strength": {
@@ -325,7 +345,7 @@
   "last_run_dates": {
     "morning_session": "2026-12-03",
     "midcap_scan": "2026-12-03",
-    "eod_session": "2026-12-16"
+    "eod_session": "2026-12-17"
   },
   "agent_tracker": {}
 }
