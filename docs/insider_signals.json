@@ -1,27 +1,47 @@
 {
-  "date": "2026-12-18",
-  "last_notified_date": "2026-12-18",
+  "date": "2026-12-22",
+  "last_notified_date": "2026-12-22",
   "signals": {
     "AAPL": {
       "insider_signal": {
         "ticker": "AAPL",
         "days_back": 60,
         "open_market_buys": 0,
-        "open_market_sells": 9,
-        "compensation_grants": 1,
-        "net_open_market_value": -74779874.74,
-        "net_open_market_fmt": "-$74.8M",
+        "open_market_sells": 6,
+        "compensation_grants": 4,
+        "net_open_market_value": -7870716.4,
+        "net_open_market_fmt": "-$7.9M",
         "largest_single_transaction": {
-          "name": "Khan Sabih",
+          "name": "Newstead Jennifer",
           "direction": "sell",
-          "dollar_value": 19594300.0,
-          "dollar_fmt": "$19.6M",
-          "date": "2026-11-27",
-          "shares_traded": 55000,
-          "price_per_share": 356.26,
+          "dollar_value": 5313658.88,
+          "dollar_fmt": "$5.3M",
+          "date": "2026-12-15",
+          "shares_traded": 16216,
+          "price_per_share": 327.68,
           "transaction_code": ""
         },
         "notable_transactions": [
+          {
+            "name": "Newstead Jennifer",
+            "direction": "sell",
+            "dollar_value": 5313658.88,
+            "dollar_fmt": "$5.3M",
+            "date": "2026-12-15",
+            "shares_traded": 16216,
+            "price_per_share": 327.68,
+            "transaction_code": ""
+          },
+          {
+            "name": "Newstead Jennifer",
+            "direction": "sell",
+            "dollar_value": 797143.16,
+            "dollar_fmt": "$797K",
+            "date": "2026-12-15",
+            "shares_traded": 2398,
+            "price_per_share": 332.42,
+            "transaction_code": ""
+          },
           {
             "name": "Newstead Jennifer",
             "direction": "sell",
@@ -41,92 +61,13 @@
             "shares_traded": 2398,
             "price_per_share": 350.93,
             "transaction_code": ""
-          },
-          {
-            "name": "Khan Sabih",
-            "direction": "sell",
-            "dollar_value": 19594300.0,
-            "dollar_fmt": "$19.6M",
-            "date": "2026-11-27",
-            "shares_traded": 55000,
-            "price_per_share": 356.26,
-            "transaction_code": ""
-          },
-          {
-            "name": "Khan Sabih",
-            "direction": "sell",
-            "dollar_value": 19215900.0,
-            "dollar_fmt": "$19.2M",
-            "date": "2026-11-25",
-            "shares_traded": 55000,
-            "price_per_share": 349.38,
-            "transaction_code": ""
-          },
-          {
-            "name": "Newstead Jennifer",
-            "direction": "sell",
-            "dollar_value": 833448.88,
-            "dollar_fmt": "$833K",
-            "date": "2026-11-24",
-            "shares_traded": 2398,
-            "price_per_share": 347.56,
-            "transaction_code": ""
-          },
-          {
-            "name": "Newstead Jennifer",
-            "direction": "sell",
-            "dollar_value": 845942.46,
-            "dollar_fmt": "$846K",
-            "date": "2026-11-17",
-            "shares_traded": 2398,
-            "price_per_share": 352.77,
-            "transaction_code": ""
-          },
-          {
-            "name": "LEVINSON ARTHUR D",
-            "direction": "sell",
-            "dollar_value": 18805303.44,
-            "dollar_fmt": "$18.8M",
-            "date": "2026-11-16",
-            "shares_traded": 53208,
-            "price_per_share": 353.43,
-            "transaction_code": ""
-          },
-          {
-            "name": "LEVINSON ARTHUR D",
-            "direction": "sell",
-            "dollar_value": 12960349.92,
-            "dollar_fmt": "$13.0M",
-            "date": "2026-11-16",
-            "shares_traded": 36792,
-            "price_per_share": 352.26,
-            "transaction_code": ""
-          },
-          {
-            "name": "Newstead Jennifer",
-            "direction": "sell",
-            "dollar_value": 842912.64,
-            "dollar_fmt": "$843K",
-            "date": "2026-11-10",
-            "shares_traded": 2399,
-            "price_per_share": 351.36,
-            "transaction_code": ""
           }
         ],
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Tariff Refunds to Consumers",
-          "date": "2026-12-18 13:38",
-          "summary": "The executives of the 11 American corporations that received the biggest tariff refunds this year received letters calling for a public commitment that tariff refunds would benefit consumers, not C-su",
-          "source": "Yahoo",
-          "keyword_matched": "tariff",
-          "sentiment_hint": "negative"
-        }
-      ],
-      "scanned_at": "2026-12-18T16:55:55.582885"
+      "trump_mentions": [],
+      "scanned_at": "2026-12-22T18:16:04.730825"
     },
     "NVDA": {
       "insider_signal": {
@@ -254,15 +195,39 @@
       },
       "trump_mentions": [
         {
-          "headline": "Trump's Impeachment Odds Top 50% After Epstein Veto Defeat: The Last 3 Times, Stocks Did Something Surprising",
-          "date": "2026-12-18 14:39",
-          "summary": "Donald Trump suffered one of the heaviest defeats of his presidency in Congress on Thursday. Wall Street celebrated one of its best days of the year. The House voted 415-5 to override his veto of a bi",
+          "headline": "Chip Export Package Clears Congress 331-0 and Heads to the White House",
+          "date": "2026-12-22 15:18",
+          "summary": "Chip Stocks News Commentary - Congress has finished writing a clearer rulebook for where America's most advanced chips and chipmaking tools can go. The House on Monday passed the Export Controls Moder",
+          "source": "Yahoo",
+          "keyword_matched": "white house",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "headline": "Chip Stocks Sink As Congress Mails Trump A 331-0 Export Bill",
+          "date": "2026-12-22 15:17",
+          "summary": "The House sent Trump export curbs that reach all the way to ASML’s Dutch backyard, and the man who has to sign them has spent the year resisting chip controls",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "headline": "Intel Slides 6% as Congress Sends Sweeping China Chip Curbs to Trump, Cooling a Rally That Has Lifted the Stock 54% This Year",
+          "date": "2026-12-22 15:06",
+          "summary": "Congress just handed Washington's toughest China chip rules to the President, and Intel's domestic factories could make it a winner or a casualty. The answer hinges on Beijing's next move and one earn",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "positive"
+        },
+        {
+          "headline": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk",
+          "date": "2026-12-22 13:55",
+          "summary": "Chip stocks and neocloud equities declined on Tuesday as the AI infrastructure trade took a hit.",
           "source": "Yahoo",
           "keyword_matched": "trump",
           "sentiment_hint": "neutral"
         }
       ],
-      "scanned_at": "2026-12-18T16:55:56.769037"
+      "scanned_at": "2026-12-22T18:16:05.836574"
     },
     "MSFT": {
       "insider_signal": {
@@ -299,7 +264,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-18T16:55:57.831548"
+      "scanned_at": "2026-12-22T18:16:07.008017"
     },
     "MU": {
       "insider_signal": {
@@ -315,8 +280,49 @@
         "signal_strength": "neutral",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-12-18T16:55:58.899879"
+      "trump_mentions": [
+        {
+          "headline": "Chip Stocks Sink As Congress Mails Trump A 331-0 Export Bill",
+          "date": "2026-12-22 15:17",
+          "summary": "The House sent Trump export curbs that reach all the way to ASML’s Dutch backyard, and the man who has to sign them has spent the year resisting chip controls",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "headline": "‘We Need More Info,’ Says Jim Cramer. Applied Materials Just Slid 7% as Congress Sends China Chip-Equipment Curbs to Trump",
+          "date": "2026-12-22 14:12",
+          "summary": "Congress just handed Trump a bill that could reach the most advanced chip tools and even the servicing of machines already in China. Cramer says the missing details change everything, and one rule sti",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "headline": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk",
+          "date": "2026-12-22 13:55",
+          "summary": "Chip stocks and neocloud equities declined on Tuesday as the AI infrastructure trade took a hit.",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "headline": "Western Digital and Seagate Soar 16% in a Week on Trump-Xi Chip Talks. Time to Buy?",
+          "date": "2026-12-22 13:06",
+          "summary": "Key TakeawaysWestern Digital rose 16% in a week alongside Seagate, as chip stocks rallied on a Trump-Xi headline and ahead of Micron’s results. Micron’s warning on weaker flash demand cost Western Dig",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "headline": "SK Hynix, Samsung and TSMC Stocks Slide as Congress Sends Trump the China Chip Bill",
+          "date": "2026-12-22 12:43",
+          "summary": "Chip stocks sold off before anyone read the bill, and its fine print may protect the very China plants investors fear for. The real threat to SK Hynix sits in a separate deadline that expires with the",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        }
+      ],
+      "scanned_at": "2026-12-22T18:16:08.180817"
     },
     "GOOGL": {
       "insider_signal": {
@@ -333,7 +339,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-18T16:56:00.041451"
+      "scanned_at": "2026-12-22T18:16:10.254475"
     },
     "META": {
       "insider_signal": {
@@ -440,7 +446,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-18T16:56:01.249181"
+      "scanned_at": "2026-12-22T18:16:11.762800"
     },
     "AMZN": {
       "insider_signal": {
@@ -556,27 +562,18 @@
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Tariff Refunds to Consumers",
-          "date": "2026-12-18 13:38",
-          "summary": "The executives of the 11 American corporations that received the biggest tariff refunds this year received letters calling for a public commitment that tariff refunds would benefit consumers, not C-su",
-          "source": "Yahoo",
-          "keyword_matched": "tariff",
-          "sentiment_hint": "negative"
-        }
-      ],
-      "scanned_at": "2026-12-18T16:56:02.347157"
+      "trump_mentions": [],
+      "scanned_at": "2026-12-22T18:16:12.863903"
     },
     "TSLA": {
       "insider_signal": {
         "ticker": "TSLA",
         "days_back": 60,
-        "open_market_buys": 2,
+        "open_market_buys": 3,
         "open_market_sells": 3,
         "compensation_grants": 4,
-        "net_open_market_value": 313868.14,
-        "net_open_market_fmt": "+$314K",
+        "net_open_market_value": 465284.14,
+        "net_open_market_fmt": "+$465K",
         "largest_single_transaction": {
           "name": "Zhu Xiaotong",
           "direction": "sell",
@@ -588,6 +585,16 @@
           "transaction_code": ""
         },
         "notable_transactions": [
+          {
+            "name": "Taneja Vaibhav",
+            "direction": "buy",
+            "dollar_value": 151416.0,
+            "dollar_fmt": "$151K",
+            "date": "2026-12-16",
+            "shares_traded": 7200,
+            "price_per_share": 21.03,
+            "transaction_code": ""
+          },
           {
             "name": "Zhu Xiaotong",
             "direction": "sell",
@@ -639,28 +646,11 @@
             "transaction_code": ""
           }
         ],
-        "signal_strength": "buy",
+        "signal_strength": "strong_buy",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "Eric Trump Likens His Approach to Elon Musk’s, Shrugs Off American Bitcoin’s Nearly $1 Billion Wipeout",
-          "date": "2026-12-18 10:45",
-          "summary": "Quick Read Eric Trump says American Bitcoin is taking a long-term approach despite a roughly $1 billion drop in the value of its holdings. He compared the company’s strategy to Elon Musk’s approach at",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "headline": "Shares of auto and auto component stocks are trading lower as stocks pull back after surging Wednesday following President Trump's tariff pause announcement.",
-          "date": "2026-12-18 10:29",
-          "summary": "",
-          "source": "Benzinga",
-          "keyword_matched": "trump",
-          "sentiment_hint": "negative"
-        }
-      ],
-      "scanned_at": "2026-12-18T16:56:03.537806"
+      "trump_mentions": [],
+      "scanned_at": "2026-12-22T18:16:13.955952"
     },
     "LLY": {
       "insider_signal": {
@@ -756,45 +746,43 @@
         "signal_strength": "strong_buy",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-12-18T16:56:04.547161"
+      "trump_mentions": [
+        {
+          "headline": "S&P 500 Up 18% in 2027, Trump Out as President, Nike Out of Dow Jones: Market Expert Jay Woods Shares New Year Predictions",
+          "date": "2026-12-22 09:30",
+          "summary": "Market expert Jay Woods shares his predictions for the S&amp;P 500, Dow Jones Industrial Average, AI stocks and more.",
+          "source": "Benzinga",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        }
+      ],
+      "scanned_at": "2026-12-22T18:16:14.971219"
     },
     "UNH": {
       "insider_signal": {
         "ticker": "UNH",
         "days_back": 60,
         "open_market_buys": 0,
-        "open_market_sells": 1,
-        "compensation_grants": 1,
-        "net_open_market_value": -236525.78,
-        "net_open_market_fmt": "-$237K",
-        "largest_single_transaction": {
-          "name": "Noel Timothy John",
-          "direction": "sell",
-          "dollar_value": 236525.78,
-          "dollar_fmt": "$237K",
-          "date": "2026-11-11",
-          "shares_traded": 587,
-          "price_per_share": 402.94,
-          "transaction_code": ""
-        },
-        "notable_transactions": [
-          {
-            "name": "Noel Timothy John",
-            "direction": "sell",
-            "dollar_value": 236525.78,
-            "dollar_fmt": "$237K",
-            "date": "2026-11-11",
-            "shares_traded": 587,
-            "price_per_share": 402.94,
-            "transaction_code": ""
-          }
-        ],
-        "signal_strength": "sell",
+        "open_market_sells": 0,
+        "compensation_grants": 10,
+        "net_open_market_value": 0.0,
+        "net_open_market_fmt": "+$0",
+        "largest_single_transaction": null,
+        "notable_transactions": [],
+        "signal_strength": "neutral",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-12-18T16:56:05.644568"
+      "trump_mentions": [
+        {
+          "headline": "S&P 500 Up 18% in 2027, Trump Out as President, Nike Out of Dow Jones: Market Expert Jay Woods Shares New Year Predictions",
+          "date": "2026-12-22 09:30",
+          "summary": "Market expert Jay Woods shares his predictions for the S&amp;P 500, Dow Jones Industrial Average, AI stocks and more.",
+          "source": "Benzinga",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        }
+      ],
+      "scanned_at": "2026-12-22T18:16:15.973453"
     },
     "JPM": {
       "insider_signal": {
@@ -811,7 +799,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-18T16:56:06.749830"
+      "scanned_at": "2026-12-22T18:16:17.086064"
     },
     "GS": {
       "insider_signal": {
@@ -819,7 +807,7 @@
         "days_back": 60,
         "open_market_buys": 0,
         "open_market_sells": 9,
-        "compensation_grants": 1,
+        "compensation_grants": 0,
         "net_open_market_value": -11401696.57,
         "net_open_market_fmt": "-$11.4M",
         "largest_single_transaction": {
@@ -897,8 +885,25 @@
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-12-18T16:56:07.720796"
+      "trump_mentions": [
+        {
+          "headline": "Elon Musk Just Gave Away $1.5 Billion of SpaceX Stock to Kids’ Trump Accounts",
+          "date": "2026-12-22 12:13",
+          "summary": "Musk's SEC filing says he gifted 10 million shares, but the deposits tallied so far fall short, and nobody has explained where the rest went. The real cost of his pledge hinges on a number no one cont",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "headline": "S&P 500 Up 18% in 2027, Trump Out as President, Nike Out of Dow Jones: Market Expert Jay Woods Shares New Year Predictions",
+          "date": "2026-12-22 09:30",
+          "summary": "Market expert Jay Woods shares his predictions for the S&amp;P 500, Dow Jones Industrial Average, AI stocks and more.",
+          "source": "Benzinga",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        }
+      ],
+      "scanned_at": "2026-12-22T18:16:18.096040"
     },
     "XOM": {
       "insider_signal": {
@@ -984,17 +989,8 @@
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord — MU, LEN, NKE, XOM in Focus (UPDATED)",
-          "date": "2026-12-17 09:37",
-          "summary": "U.S. stock futures rose on Thursday, as the Dow Jones, S&amp;P 500, and Nasdaq 100 indices advanced, following Wednesday&#39;s higher close.",
-          "source": "Benzinga",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        }
-      ],
-      "scanned_at": "2026-12-18T16:56:08.801518"
+      "trump_mentions": [],
+      "scanned_at": "2026-12-22T18:16:19.098563"
     },
     "CVX": {
       "insider_signal": {
@@ -1070,8 +1066,17 @@
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-12-18T16:56:09.791750"
+      "trump_mentions": [
+        {
+          "headline": "S&P 500 Up 18% in 2027, Trump Out as President, Nike Out of Dow Jones: Market Expert Jay Woods Shares New Year Predictions",
+          "date": "2026-12-22 09:30",
+          "summary": "Market expert Jay Woods shares his predictions for the S&amp;P 500, Dow Jones Industrial Average, AI stocks and more.",
+          "source": "Benzinga",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        }
+      ],
+      "scanned_at": "2026-12-22T18:16:20.083995"
     },
     "CAT": {
       "insider_signal": {
@@ -1127,7 +1132,7 @@
           "sentiment_hint": "negative"
         }
       ],
-      "scanned_at": "2026-12-18T16:56:10.789739"
+      "scanned_at": "2026-12-22T18:16:21.113904"
     },
     "GE": {
       "insider_signal": {
@@ -1203,17 +1208,8 @@
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "Trump Calls India Pact “a $500 Billion Deal.” Boeing Jets Are Part of It, and Boeing Needs the Orders",
-          "date": "2026-12-17 05:30",
-          "summary": "Key TakeawaysPresident Trump called his India pact “a $500 billion deal,” the same five-year purchase figure India said in February it intends to spend on U. S.",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        }
-      ],
-      "scanned_at": "2026-12-18T16:56:11.899754"
+      "trump_mentions": [],
+      "scanned_at": "2026-12-22T18:16:22.150237"
     },
     "WMT": {
       "insider_signal": {
@@ -1222,8 +1218,8 @@
         "open_market_buys": 0,
         "open_market_sells": 10,
         "compensation_grants": 0,
-        "net_open_market_value": -7554566.97,
-        "net_open_market_fmt": "-$7.6M",
+        "net_open_market_value": -7813846.93,
+        "net_open_market_fmt": "-$7.8M",
         "largest_single_transaction": {
           "name": "Kumar Suresh",
           "direction": "sell",
@@ -1235,6 +1231,26 @@
           "transaction_code": ""
         },
         "notable_transactions": [
+          {
+            "name": "Nicholas Christopher James",
+            "direction": "sell",
+            "dollar_value": 343853.87,
+            "dollar_fmt": "$344K",
+            "date": "2026-12-17",
+            "shares_traded": 2900,
+            "price_per_share": 118.5703,
+            "transaction_code": ""
+          },
+          {
+            "name": "Furner John R.",
+            "direction": "sell",
+            "dollar_value": 1556173.5,
+            "dollar_fmt": "$1.6M",
+            "date": "2026-12-17",
+            "shares_traded": 13125,
+            "price_per_share": 118.5656,
+            "transaction_code": ""
+          },
           {
             "name": "Dallaire Seth",
             "direction": "sell",
@@ -1284,60 +1300,23 @@
             "shares_traded": 5808,
             "price_per_share": 129.265,
             "transaction_code": ""
-          },
-          {
-            "name": "Furner John R.",
-            "direction": "sell",
-            "dollar_value": 754291.03,
-            "dollar_fmt": "$754K",
-            "date": "2026-11-20",
-            "shares_traded": 5835,
-            "price_per_share": 129.2701,
-            "transaction_code": ""
-          },
-          {
-            "name": "Furner John R.",
-            "direction": "sell",
-            "dollar_value": 886456.38,
-            "dollar_fmt": "$886K",
-            "date": "2026-11-20",
-            "shares_traded": 6890,
-            "price_per_share": 128.6584,
-            "transaction_code": ""
           }
         ],
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Tariff Refunds to Consumers",
-          "date": "2026-12-18 13:38",
-          "summary": "The executives of the 11 American corporations that received the biggest tariff refunds this year received letters calling for a public commitment that tariff refunds would benefit consumers, not C-su",
-          "source": "Yahoo",
-          "keyword_matched": "tariff",
-          "sentiment_hint": "negative"
-        },
-        {
-          "headline": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
-          "date": "2026-12-17 17:13",
-          "summary": "Edward Markey of Massachusetts sent letters to the leadership at companies with the biggest reimbursements, including Amazon, Walmart and Target.",
-          "source": "Yahoo",
-          "keyword_matched": "tariff",
-          "sentiment_hint": "negative"
-        }
-      ],
-      "scanned_at": "2026-12-18T16:56:12.930910"
+      "trump_mentions": [],
+      "scanned_at": "2026-12-22T18:16:23.298146"
     },
     "COST": {
       "insider_signal": {
         "ticker": "COST",
         "days_back": 60,
         "open_market_buys": 0,
-        "open_market_sells": 4,
-        "compensation_grants": 6,
-        "net_open_market_value": -7276641.28,
-        "net_open_market_fmt": "-$7.3M",
+        "open_market_sells": 5,
+        "compensation_grants": 5,
+        "net_open_market_value": -8160048.48,
+        "net_open_market_fmt": "-$8.2M",
         "largest_single_transaction": {
           "name": "Riel Pierre",
           "direction": "sell",
@@ -1349,6 +1328,16 @@
           "transaction_code": ""
         },
         "notable_transactions": [
+          {
+            "name": "POLIT JAVIER",
+            "direction": "sell",
+            "dollar_value": 883407.2,
+            "dollar_fmt": "$883K",
+            "date": "2026-12-15",
+            "shares_traded": 865,
+            "price_per_share": 1021.28,
+            "transaction_code": ""
+          },
           {
             "name": "Barbre Tiffany Marie",
             "direction": "sell",
@@ -1383,8 +1372,41 @@
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-12-18T16:56:13.962204"
+      "trump_mentions": [
+        {
+          "headline": "Costco Lowering Prices on Certain Items After Accumulating $489 Million in Tariff Refunds",
+          "date": "2026-12-22 16:38",
+          "summary": "Costco is taking its tariff refunds and using that money to make items more affordable for consumers. President Donald Trump previously imposed tariffs under the International Emergency Economic Power",
+          "source": "Yahoo",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "negative"
+        },
+        {
+          "headline": "Costco uses tariff refunds to lower prices on ground beef, toilet paper",
+          "date": "2026-12-22 15:50",
+          "summary": "Costco is lowering its prices on its best-selling items.",
+          "source": "Yahoo",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "negative"
+        },
+        {
+          "headline": "Costco's $489 million tariff refund is a win for shoppers",
+          "date": "2026-12-22 14:48",
+          "summary": "Costco (COST) is passing savings back to customers after receiving $489 million in tariff refunds. “The 8:30\" hosts Jake Conley, Julie Hyman, and Pras Subramanian break down the wholesale retailer's p",
+          "source": "Yahoo",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "positive"
+        },
+        {
+          "headline": "Costco gets $489M in tariff refunds. Here's what's cheaper",
+          "date": "2026-12-21 21:44",
+          "summary": "Costco is cutting prices on popular items after recovering $489 million in tariff refunds, passing savings along to shoppers.",
+          "source": "Yahoo",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "negative"
+        }
+      ],
+      "scanned_at": "2026-12-22T18:16:24.326389"
     },
     "FCX": {
       "insider_signal": {
@@ -1401,7 +1423,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-18T16:56:14.867106"
+      "scanned_at": "2026-12-22T18:16:25.243412"
     },
     "NEE": {
       "insider_signal": {
@@ -1409,7 +1431,7 @@
         "days_back": 60,
         "open_market_buys": 3,
         "open_market_sells": 3,
-        "compensation_grants": 1,
+        "compensation_grants": 0,
         "net_open_market_value": -573892.0,
         "net_open_market_fmt": "-$574K",
         "largest_single_transaction": {
@@ -1438,7 +1460,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-18T16:56:15.797069"
+      "scanned_at": "2026-12-22T18:16:26.291244"
     },
     "PLD": {
       "insider_signal": {
@@ -1474,8 +1496,17 @@
         "signal_strength": "strong_buy",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-12-18T16:56:16.908972"
+      "trump_mentions": [
+        {
+          "headline": "3 Industrial REITs for 2027 as Tariffs Drive US Supply-Chain Shifts",
+          "date": "2026-12-21 15:12",
+          "summary": "Three industrial REITs offer distinct exposure to 2027 supply-chain shifts, with leasing strength, development pipelines and financial flexibility in focus.",
+          "source": "Yahoo",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "neutral"
+        }
+      ],
+      "scanned_at": "2026-12-22T18:16:27.400110"
     }
   }
 }
