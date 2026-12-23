@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "last_notified_date": "2026-12-22",
+  "date": "2026-12-23",
+  "last_notified_date": "2026-12-23",
   "signals": {
     "AAPL": {
       "insider_signal": {
@@ -67,7 +67,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-22T18:16:04.730825"
+      "scanned_at": "2026-12-23T18:12:56.387793"
     },
     "NVDA": {
       "insider_signal": {
@@ -195,39 +195,23 @@
       },
       "trump_mentions": [
         {
-          "headline": "Chip Export Package Clears Congress 331-0 and Heads to the White House",
-          "date": "2026-12-22 15:18",
-          "summary": "Chip Stocks News Commentary - Congress has finished writing a clearer rulebook for where America's most advanced chips and chipmaking tools can go. The House on Monday passed the Export Controls Moder",
-          "source": "Yahoo",
-          "keyword_matched": "white house",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "headline": "Chip Stocks Sink As Congress Mails Trump A 331-0 Export Bill",
-          "date": "2026-12-22 15:17",
-          "summary": "The House sent Trump export curbs that reach all the way to ASML’s Dutch backyard, and the man who has to sign them has spent the year resisting chip controls",
+          "headline": "Trump on Nvidia’s China Chips: “Sell Them Everything Else.” The House Passed the Curbs 331-0. Who Wins?",
+          "date": "2026-12-23 15:19",
+          "summary": "Key TakeawaysPresident Trump said only Nvidia’s Blackwell and newer chips should be kept from China, and warned that the export bill on his desk would likely start a trade war. The bill passed the Hou",
           "source": "Yahoo",
           "keyword_matched": "trump",
           "sentiment_hint": "neutral"
         },
         {
-          "headline": "Intel Slides 6% as Congress Sends Sweeping China Chip Curbs to Trump, Cooling a Rally That Has Lifted the Stock 54% This Year",
-          "date": "2026-12-22 15:06",
-          "summary": "Congress just handed Washington's toughest China chip rules to the President, and Intel's domestic factories could make it a winner or a casualty. The answer hinges on Beijing's next move and one earn",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "positive"
-        },
-        {
-          "headline": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk",
-          "date": "2026-12-22 13:55",
-          "summary": "Chip stocks and neocloud equities declined on Tuesday as the AI infrastructure trade took a hit.",
+          "headline": "Trump In a Bind Over Curbing Chip Exports to China",
+          "date": "2026-12-23 15:02",
+          "summary": "Sarah Kunst, Cleo Capital founder and general partner, says it's very clear that President Donald Trump doesn't know if he'll sign the China chip export legislation into law. Kunst says if China retal",
           "source": "Yahoo",
           "keyword_matched": "trump",
           "sentiment_hint": "neutral"
         }
       ],
-      "scanned_at": "2026-12-22T18:16:05.836574"
+      "scanned_at": "2026-12-23T18:12:57.478791"
     },
     "MSFT": {
       "insider_signal": {
@@ -264,7 +248,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-22T18:16:07.008017"
+      "scanned_at": "2026-12-23T18:12:58.919251"
     },
     "MU": {
       "insider_signal": {
@@ -280,49 +264,8 @@
         "signal_strength": "neutral",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "Chip Stocks Sink As Congress Mails Trump A 331-0 Export Bill",
-          "date": "2026-12-22 15:17",
-          "summary": "The House sent Trump export curbs that reach all the way to ASML’s Dutch backyard, and the man who has to sign them has spent the year resisting chip controls",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "headline": "‘We Need More Info,’ Says Jim Cramer. Applied Materials Just Slid 7% as Congress Sends China Chip-Equipment Curbs to Trump",
-          "date": "2026-12-22 14:12",
-          "summary": "Congress just handed Trump a bill that could reach the most advanced chip tools and even the servicing of machines already in China. Cramer says the missing details change everything, and one rule sti",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "headline": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk",
-          "date": "2026-12-22 13:55",
-          "summary": "Chip stocks and neocloud equities declined on Tuesday as the AI infrastructure trade took a hit.",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "headline": "Western Digital and Seagate Soar 16% in a Week on Trump-Xi Chip Talks. Time to Buy?",
-          "date": "2026-12-22 13:06",
-          "summary": "Key TakeawaysWestern Digital rose 16% in a week alongside Seagate, as chip stocks rallied on a Trump-Xi headline and ahead of Micron’s results. Micron’s warning on weaker flash demand cost Western Dig",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "headline": "SK Hynix, Samsung and TSMC Stocks Slide as Congress Sends Trump the China Chip Bill",
-          "date": "2026-12-22 12:43",
-          "summary": "Chip stocks sold off before anyone read the bill, and its fine print may protect the very China plants investors fear for. The real threat to SK Hynix sits in a separate deadline that expires with the",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        }
-      ],
-      "scanned_at": "2026-12-22T18:16:08.180817"
+      "trump_mentions": [],
+      "scanned_at": "2026-12-23T18:12:59.871040"
     },
     "GOOGL": {
       "insider_signal": {
@@ -339,7 +282,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-22T18:16:10.254475"
+      "scanned_at": "2026-12-23T18:13:00.961489"
     },
     "META": {
       "insider_signal": {
@@ -446,7 +389,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-22T18:16:11.762800"
+      "scanned_at": "2026-12-23T18:13:02.215230"
     },
     "AMZN": {
       "insider_signal": {
@@ -563,7 +506,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-22T18:16:12.863903"
+      "scanned_at": "2026-12-23T18:13:03.203364"
     },
     "TSLA": {
       "insider_signal": {
@@ -650,7 +593,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-22T18:16:13.955952"
+      "scanned_at": "2026-12-23T18:13:04.303128"
     },
     "LLY": {
       "insider_signal": {
@@ -756,7 +699,7 @@
           "sentiment_hint": "neutral"
         }
       ],
-      "scanned_at": "2026-12-22T18:16:14.971219"
+      "scanned_at": "2026-12-23T18:13:06.025011"
     },
     "UNH": {
       "insider_signal": {
@@ -782,7 +725,7 @@
           "sentiment_hint": "neutral"
         }
       ],
-      "scanned_at": "2026-12-22T18:16:15.973453"
+      "scanned_at": "2026-12-23T18:13:06.973065"
     },
     "JPM": {
       "insider_signal": {
@@ -799,7 +742,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-22T18:16:17.086064"
+      "scanned_at": "2026-12-23T18:13:07.886675"
     },
     "GS": {
       "insider_signal": {
@@ -903,7 +846,7 @@
           "sentiment_hint": "neutral"
         }
       ],
-      "scanned_at": "2026-12-22T18:16:18.096040"
+      "scanned_at": "2026-12-23T18:13:08.797367"
     },
     "XOM": {
       "insider_signal": {
@@ -990,93 +933,33 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-22T18:16:19.098563"
+      "scanned_at": "2026-12-23T18:13:09.665536"
     },
     "CVX": {
       "insider_signal": {
         "ticker": "CVX",
         "days_back": 60,
-        "open_market_buys": 4,
+        "open_market_buys": 0,
         "open_market_sells": 3,
-        "compensation_grants": 3,
-        "net_open_market_value": -2358287.49,
-        "net_open_market_fmt": "-$2.4M",
+        "compensation_grants": 7,
+        "net_open_market_value": -32068.62,
+        "net_open_market_fmt": "-$32K",
         "largest_single_transaction": {
-          "name": "NELSON MARK A",
+          "name": "Walz Andrew Benjamin",
           "direction": "sell",
-          "dollar_value": 6335532.28,
-          "dollar_fmt": "$6.3M",
-          "date": "2026-11-10",
-          "shares_traded": 30100,
-          "price_per_share": 210.4828,
+          "dollar_value": 19870.74,
+          "dollar_fmt": "$20K",
+          "date": "2026-12-17",
+          "shares_traded": 101,
+          "price_per_share": 196.74,
           "transaction_code": ""
         },
-        "notable_transactions": [
-          {
-            "name": "Pate R. Hewitt",
-            "direction": "sell",
-            "dollar_value": 985350.9,
-            "dollar_fmt": "$985K",
-            "date": "2026-11-23",
-            "shares_traded": 4790,
-            "price_per_share": 205.71,
-            "transaction_code": ""
-          },
-          {
-            "name": "Booth Thomas Ryder",
-            "direction": "sell",
-            "dollar_value": 1272822.0,
-            "dollar_fmt": "$1.3M",
-            "date": "2026-11-11",
-            "shares_traded": 6000,
-            "price_per_share": 212.137,
-            "transaction_code": ""
-          },
-          {
-            "name": "Booth Thomas Ryder",
-            "direction": "buy",
-            "dollar_value": 796140.0,
-            "dollar_fmt": "$796K",
-            "date": "2026-11-11",
-            "shares_traded": 6000,
-            "price_per_share": 132.69,
-            "transaction_code": ""
-          },
-          {
-            "name": "NELSON MARK A",
-            "direction": "sell",
-            "dollar_value": 6335532.28,
-            "dollar_fmt": "$6.3M",
-            "date": "2026-11-10",
-            "shares_traded": 30100,
-            "price_per_share": 210.4828,
-            "transaction_code": ""
-          },
-          {
-            "name": "NELSON MARK A",
-            "direction": "buy",
-            "dollar_value": 5390308.0,
-            "dollar_fmt": "$5.4M",
-            "date": "2026-11-10",
-            "shares_traded": 30100,
-            "price_per_share": 179.08,
-            "transaction_code": ""
-          }
-        ],
-        "signal_strength": "strong_sell",
+        "notable_transactions": [],
+        "signal_strength": "neutral",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "S&P 500 Up 18% in 2027, Trump Out as President, Nike Out of Dow Jones: Market Expert Jay Woods Shares New Year Predictions",
-          "date": "2026-12-22 09:30",
-          "summary": "Market expert Jay Woods shares his predictions for the S&amp;P 500, Dow Jones Industrial Average, AI stocks and more.",
-          "source": "Benzinga",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        }
-      ],
-      "scanned_at": "2026-12-22T18:16:20.083995"
+      "trump_mentions": [],
+      "scanned_at": "2026-12-23T18:13:10.718168"
     },
     "CAT": {
       "insider_signal": {
@@ -1122,17 +1005,8 @@
         "signal_strength": "strong_buy",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Tariff Refunds to Consumers",
-          "date": "2026-12-18 13:38",
-          "summary": "The executives of the 11 American corporations that received the biggest tariff refunds this year received letters calling for a public commitment that tariff refunds would benefit consumers, not C-su",
-          "source": "Yahoo",
-          "keyword_matched": "tariff",
-          "sentiment_hint": "negative"
-        }
-      ],
-      "scanned_at": "2026-12-22T18:16:21.113904"
+      "trump_mentions": [],
+      "scanned_at": "2026-12-23T18:13:11.663462"
     },
     "GE": {
       "insider_signal": {
@@ -1209,7 +1083,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-22T18:16:22.150237"
+      "scanned_at": "2026-12-23T18:13:12.695601"
     },
     "WMT": {
       "insider_signal": {
@@ -1306,7 +1180,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-22T18:16:23.298146"
+      "scanned_at": "2026-12-23T18:13:13.587248"
     },
     "COST": {
       "insider_signal": {
@@ -1374,6 +1248,38 @@
       },
       "trump_mentions": [
         {
+          "headline": "Costco Is Giving Shoppers Most of Its $489 Million in Tariff Refunds. Charlie Munger Told Shareholders in 2011 Why That Creates ‘Ferocious Customer Loyalty’",
+          "date": "2026-12-23 10:43",
+          "summary": "Costco has collected $489 million in tariff refunds and is giving most of it to shoppers in lower prices. Charlie Munger described that habit in 2011. For a holder of 100 shares the whole refund is ab",
+          "source": "Yahoo",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "negative"
+        },
+        {
+          "headline": "Costco cutting prices on popular items after receiving tariff refunds",
+          "date": "2026-12-22 20:59",
+          "summary": "Costco is turning $489 million in IEEPA tariff refunds into lower prices on ribeye steaks, Kirkland coffee, Christmas trees and more, Ron Vachris says.",
+          "source": "Yahoo",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "negative"
+        },
+        {
+          "headline": "Costco's $489M tariff refund triggers sweeping price cuts",
+          "date": "2026-12-22 19:17",
+          "summary": "Costco is cutting prices after the Supreme Court struck down import tariffs. Customers may find discounted favorites and other lower priced products.",
+          "source": "Yahoo",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "negative"
+        },
+        {
+          "headline": "Costco Cuts Prices After Receiving $305 Million in Tariff Refunds",
+          "date": "2026-12-22 19:15",
+          "summary": "The retailer is passing tariff savings on to shoppers.",
+          "source": "Yahoo",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "negative"
+        },
+        {
           "headline": "Costco Lowering Prices on Certain Items After Accumulating $489 Million in Tariff Refunds",
           "date": "2026-12-22 16:38",
           "summary": "Costco is taking its tariff refunds and using that money to make items more affordable for consumers. President Donald Trump previously imposed tariffs under the International Emergency Economic Power",
@@ -1398,15 +1304,15 @@
           "sentiment_hint": "positive"
         },
         {
-          "headline": "Costco gets $489M in tariff refunds. Here's what's cheaper",
-          "date": "2026-12-21 21:44",
-          "summary": "Costco is cutting prices on popular items after recovering $489 million in tariff refunds, passing savings along to shoppers.",
-          "source": "Yahoo",
+          "headline": "Costco Tariff Refunds Pass on Lower Prices to Customers: Shoppers Save on Coffee, Beef, Christmas Trees and More",
+          "date": "2026-12-22 12:59",
+          "summary": "Costco is paying back $489 million in tariff refunds to customers with selective price cuts. Here are the items that are cheaper.",
+          "source": "Benzinga",
           "keyword_matched": "tariff",
           "sentiment_hint": "negative"
         }
       ],
-      "scanned_at": "2026-12-22T18:16:24.326389"
+      "scanned_at": "2026-12-23T18:13:14.480937"
     },
     "FCX": {
       "insider_signal": {
@@ -1423,7 +1329,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-22T18:16:25.243412"
+      "scanned_at": "2026-12-23T18:13:15.318799"
     },
     "NEE": {
       "insider_signal": {
@@ -1460,16 +1366,16 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-22T18:16:26.291244"
+      "scanned_at": "2026-12-23T18:13:16.147545"
     },
     "PLD": {
       "insider_signal": {
         "ticker": "PLD",
         "days_back": 60,
         "open_market_buys": 1,
-        "open_market_sells": 1,
+        "open_market_sells": 2,
         "compensation_grants": 2,
-        "net_open_market_value": 571988.65,
+        "net_open_market_value": 571863.65,
         "net_open_market_fmt": "+$572K",
         "largest_single_transaction": {
           "name": "KELLY ALFRED F JR",
@@ -1506,7 +1412,7 @@
           "sentiment_hint": "neutral"
         }
       ],
-      "scanned_at": "2026-12-22T18:16:27.400110"
+      "scanned_at": "2026-12-23T18:13:16.993975"
     }
   }
 }
