@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "last_notified_date": "2026-12-23",
+  "date": "2026-12-24",
+  "last_notified_date": "2026-12-24",
   "signals": {
     "AAPL": {
       "insider_signal": {
@@ -67,7 +67,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-23T18:12:56.387793"
+      "scanned_at": "2026-12-24T17:56:22.786920"
     },
     "NVDA": {
       "insider_signal": {
@@ -195,23 +195,15 @@
       },
       "trump_mentions": [
         {
-          "headline": "Trump on Nvidia’s China Chips: “Sell Them Everything Else.” The House Passed the Curbs 331-0. Who Wins?",
-          "date": "2026-12-23 15:19",
-          "summary": "Key TakeawaysPresident Trump said only Nvidia’s Blackwell and newer chips should be kept from China, and warned that the export bill on his desk would likely start a trade war. The bill passed the Hou",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "headline": "Trump In a Bind Over Curbing Chip Exports to China",
-          "date": "2026-12-23 15:02",
-          "summary": "Sarah Kunst, Cleo Capital founder and general partner, says it's very clear that President Donald Trump doesn't know if he'll sign the China chip export legislation into law. Kunst says if China retal",
+          "headline": "‘Obsolete in 15 Minutes,’ Says Donald Trump of NVIDIA’s Blackwell Chips. The Stock Has Surged 15% in a Week as He Pushes Back on a Chip Export Bill",
+          "date": "2026-12-24 14:53",
+          "summary": "A unanimous Congress sent Trump a China chip bill that he says could spark a trade war, and NVIDIA's flagship hardware sits in the crosshairs. With a January 1 deadline looming, three outcomes could r",
           "source": "Yahoo",
           "keyword_matched": "trump",
           "sentiment_hint": "neutral"
         }
       ],
-      "scanned_at": "2026-12-23T18:12:57.478791"
+      "scanned_at": "2026-12-24T17:56:23.426212"
     },
     "MSFT": {
       "insider_signal": {
@@ -247,8 +239,17 @@
         "signal_strength": "sell",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-12-23T18:12:58.919251"
+      "trump_mentions": [
+        {
+          "headline": "Frontier Model Forum Retains Simpson Thacher & Bartlett After Trump Administration Asked It To Hire Outside Counsel: The Information",
+          "date": "2026-12-24 10:13",
+          "summary": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house",
+          "source": "Benzinga",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        }
+      ],
+      "scanned_at": "2026-12-24T17:56:24.319615"
     },
     "MU": {
       "insider_signal": {
@@ -265,7 +266,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-23T18:12:59.871040"
+      "scanned_at": "2026-12-24T17:56:24.958172"
     },
     "GOOGL": {
       "insider_signal": {
@@ -282,7 +283,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-23T18:13:00.961489"
+      "scanned_at": "2026-12-24T17:56:25.704168"
     },
     "META": {
       "insider_signal": {
@@ -389,7 +390,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-23T18:13:02.215230"
+      "scanned_at": "2026-12-24T17:56:26.527727"
     },
     "AMZN": {
       "insider_signal": {
@@ -506,7 +507,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-23T18:13:03.203364"
+      "scanned_at": "2026-12-24T17:56:27.348919"
     },
     "TSLA": {
       "insider_signal": {
@@ -593,7 +594,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-23T18:13:04.303128"
+      "scanned_at": "2026-12-24T17:56:28.101263"
     },
     "LLY": {
       "insider_signal": {
@@ -602,8 +603,8 @@
         "open_market_buys": 7,
         "open_market_sells": 1,
         "compensation_grants": 2,
-        "net_open_market_value": 1010274.19,
-        "net_open_market_fmt": "+$1.0M",
+        "net_open_market_value": 316341.65,
+        "net_open_market_fmt": "+$316K",
         "largest_single_transaction": {
           "name": "Ho Carole",
           "direction": "sell",
@@ -654,52 +655,13 @@
             "shares_traded": 168,
             "price_per_share": 1431.67,
             "transaction_code": ""
-          },
-          {
-            "name": "Kaelin William G Jr",
-            "direction": "buy",
-            "dollar_value": 240520.56,
-            "dollar_fmt": "$241K",
-            "date": "2026-11-16",
-            "shares_traded": 168,
-            "price_per_share": 1431.67,
-            "transaction_code": ""
-          },
-          {
-            "name": "Baicker Katherine",
-            "direction": "buy",
-            "dollar_value": 240520.56,
-            "dollar_fmt": "$241K",
-            "date": "2026-11-16",
-            "shares_traded": 168,
-            "price_per_share": 1431.67,
-            "transaction_code": ""
-          },
-          {
-            "name": "LUCIANO JUAN R",
-            "direction": "buy",
-            "dollar_value": 240520.56,
-            "dollar_fmt": "$241K",
-            "date": "2026-11-16",
-            "shares_traded": 168,
-            "price_per_share": 1431.67,
-            "transaction_code": ""
           }
         ],
         "signal_strength": "strong_buy",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "S&P 500 Up 18% in 2027, Trump Out as President, Nike Out of Dow Jones: Market Expert Jay Woods Shares New Year Predictions",
-          "date": "2026-12-22 09:30",
-          "summary": "Market expert Jay Woods shares his predictions for the S&amp;P 500, Dow Jones Industrial Average, AI stocks and more.",
-          "source": "Benzinga",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        }
-      ],
-      "scanned_at": "2026-12-23T18:13:06.025011"
+      "trump_mentions": [],
+      "scanned_at": "2026-12-24T17:56:28.734337"
     },
     "UNH": {
       "insider_signal": {
@@ -715,17 +677,8 @@
         "signal_strength": "neutral",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "S&P 500 Up 18% in 2027, Trump Out as President, Nike Out of Dow Jones: Market Expert Jay Woods Shares New Year Predictions",
-          "date": "2026-12-22 09:30",
-          "summary": "Market expert Jay Woods shares his predictions for the S&amp;P 500, Dow Jones Industrial Average, AI stocks and more.",
-          "source": "Benzinga",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        }
-      ],
-      "scanned_at": "2026-12-23T18:13:06.973065"
+      "trump_mentions": [],
+      "scanned_at": "2026-12-24T17:56:29.482611"
     },
     "JPM": {
       "insider_signal": {
@@ -742,7 +695,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-23T18:13:07.886675"
+      "scanned_at": "2026-12-24T17:56:30.172749"
     },
     "GS": {
       "insider_signal": {
@@ -828,25 +781,8 @@
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "Elon Musk Just Gave Away $1.5 Billion of SpaceX Stock to Kids’ Trump Accounts",
-          "date": "2026-12-22 12:13",
-          "summary": "Musk's SEC filing says he gifted 10 million shares, but the deposits tallied so far fall short, and nobody has explained where the rest went. The real cost of his pledge hinges on a number no one cont",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "headline": "S&P 500 Up 18% in 2027, Trump Out as President, Nike Out of Dow Jones: Market Expert Jay Woods Shares New Year Predictions",
-          "date": "2026-12-22 09:30",
-          "summary": "Market expert Jay Woods shares his predictions for the S&amp;P 500, Dow Jones Industrial Average, AI stocks and more.",
-          "source": "Benzinga",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        }
-      ],
-      "scanned_at": "2026-12-23T18:13:08.797367"
+      "trump_mentions": [],
+      "scanned_at": "2026-12-24T17:56:30.773456"
     },
     "XOM": {
       "insider_signal": {
@@ -933,7 +869,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-23T18:13:09.665536"
+      "scanned_at": "2026-12-24T17:56:31.367132"
     },
     "CVX": {
       "insider_signal": {
@@ -959,7 +895,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-23T18:13:10.718168"
+      "scanned_at": "2026-12-24T17:56:31.963172"
     },
     "CAT": {
       "insider_signal": {
@@ -1006,7 +942,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-23T18:13:11.663462"
+      "scanned_at": "2026-12-24T17:56:32.586932"
     },
     "GE": {
       "insider_signal": {
@@ -1082,8 +1018,17 @@
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-12-23T18:13:12.695601"
+      "trump_mentions": [
+        {
+          "headline": "Trump Thanks Air India for Buying Boeing Dreamliners, Calls Plane Maker 'a Great American Company'",
+          "date": "2026-12-23 23:22",
+          "summary": "Trump praised Air India for buying Boeing jets as the airline prepares to upgrade its Mumbai-New York routes with new Dreamliners.",
+          "source": "Benzinga",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        }
+      ],
+      "scanned_at": "2026-12-24T17:56:33.287478"
     },
     "WMT": {
       "insider_signal": {
@@ -1179,8 +1124,25 @@
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-12-23T18:13:13.587248"
+      "trump_mentions": [
+        {
+          "headline": "Target Stock Is Up 64% This Year — Store Makeover Pays Off, But $1.3B Tariff Windfall Clouds 2027",
+          "date": "2026-12-24 09:37",
+          "summary": "Target’s sales rebound, but tariff refunds and rising costs loom.",
+          "source": "Yahoo",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "negative"
+        },
+        {
+          "headline": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
+          "date": "2026-12-24 05:01",
+          "summary": "Sen. Elizabeth Warren said big retailers are misleading shoppers with holiday sales while keeping tariff refunds consumers helped pay for.",
+          "source": "Benzinga",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "negative"
+        }
+      ],
+      "scanned_at": "2026-12-24T17:56:33.949423"
     },
     "COST": {
       "insider_signal": {
@@ -1248,6 +1210,30 @@
       },
       "trump_mentions": [
         {
+          "headline": "Costco says it’s slashing prices after tariff refunds to help strapped consumers. Which items can you snag on the cheap?",
+          "date": "2026-12-24 11:00",
+          "summary": "“We’re trying to invest in the items that have the most impact on members and trying to put dollars back into things that can help the consumer.”",
+          "source": "Yahoo",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "negative"
+        },
+        {
+          "headline": "Target Stock Is Up 64% This Year — Store Makeover Pays Off, But $1.3B Tariff Windfall Clouds 2027",
+          "date": "2026-12-24 09:37",
+          "summary": "Target’s sales rebound, but tariff refunds and rising costs loom.",
+          "source": "Yahoo",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "negative"
+        },
+        {
+          "headline": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
+          "date": "2026-12-24 05:01",
+          "summary": "Sen. Elizabeth Warren said big retailers are misleading shoppers with holiday sales while keeping tariff refunds consumers helped pay for.",
+          "source": "Benzinga",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "negative"
+        },
+        {
           "headline": "Costco Is Giving Shoppers Most of Its $489 Million in Tariff Refunds. Charlie Munger Told Shareholders in 2011 Why That Creates ‘Ferocious Customer Loyalty’",
           "date": "2026-12-23 10:43",
           "summary": "Costco has collected $489 million in tariff refunds and is giving most of it to shoppers in lower prices. Charlie Munger described that habit in 2011. For a holder of 100 shares the whole refund is ab",
@@ -1262,57 +1248,9 @@
           "source": "Yahoo",
           "keyword_matched": "tariff",
           "sentiment_hint": "negative"
-        },
-        {
-          "headline": "Costco's $489M tariff refund triggers sweeping price cuts",
-          "date": "2026-12-22 19:17",
-          "summary": "Costco is cutting prices after the Supreme Court struck down import tariffs. Customers may find discounted favorites and other lower priced products.",
-          "source": "Yahoo",
-          "keyword_matched": "tariff",
-          "sentiment_hint": "negative"
-        },
-        {
-          "headline": "Costco Cuts Prices After Receiving $305 Million in Tariff Refunds",
-          "date": "2026-12-22 19:15",
-          "summary": "The retailer is passing tariff savings on to shoppers.",
-          "source": "Yahoo",
-          "keyword_matched": "tariff",
-          "sentiment_hint": "negative"
-        },
-        {
-          "headline": "Costco Lowering Prices on Certain Items After Accumulating $489 Million in Tariff Refunds",
-          "date": "2026-12-22 16:38",
-          "summary": "Costco is taking its tariff refunds and using that money to make items more affordable for consumers. President Donald Trump previously imposed tariffs under the International Emergency Economic Power",
-          "source": "Yahoo",
-          "keyword_matched": "tariff",
-          "sentiment_hint": "negative"
-        },
-        {
-          "headline": "Costco uses tariff refunds to lower prices on ground beef, toilet paper",
-          "date": "2026-12-22 15:50",
-          "summary": "Costco is lowering its prices on its best-selling items.",
-          "source": "Yahoo",
-          "keyword_matched": "tariff",
-          "sentiment_hint": "negative"
-        },
-        {
-          "headline": "Costco's $489 million tariff refund is a win for shoppers",
-          "date": "2026-12-22 14:48",
-          "summary": "Costco (COST) is passing savings back to customers after receiving $489 million in tariff refunds. “The 8:30\" hosts Jake Conley, Julie Hyman, and Pras Subramanian break down the wholesale retailer's p",
-          "source": "Yahoo",
-          "keyword_matched": "tariff",
-          "sentiment_hint": "positive"
-        },
-        {
-          "headline": "Costco Tariff Refunds Pass on Lower Prices to Customers: Shoppers Save on Coffee, Beef, Christmas Trees and More",
-          "date": "2026-12-22 12:59",
-          "summary": "Costco is paying back $489 million in tariff refunds to customers with selective price cuts. Here are the items that are cheaper.",
-          "source": "Benzinga",
-          "keyword_matched": "tariff",
-          "sentiment_hint": "negative"
         }
       ],
-      "scanned_at": "2026-12-23T18:13:14.480937"
+      "scanned_at": "2026-12-24T17:56:34.553447"
     },
     "FCX": {
       "insider_signal": {
@@ -1329,7 +1267,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-23T18:13:15.318799"
+      "scanned_at": "2026-12-24T17:56:35.142756"
     },
     "NEE": {
       "insider_signal": {
@@ -1366,7 +1304,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-23T18:13:16.147545"
+      "scanned_at": "2026-12-24T17:56:35.735212"
     },
     "PLD": {
       "insider_signal": {
@@ -1412,7 +1350,7 @@
           "sentiment_hint": "neutral"
         }
       ],
-      "scanned_at": "2026-12-23T18:13:16.993975"
+      "scanned_at": "2026-12-24T17:56:36.344887"
     }
   }
 }
