@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "last_notified_date": "2026-12-25",
+  "date": "2026-12-30",
+  "last_notified_date": "2026-12-30",
   "signals": {
     "AAPL": {
       "insider_signal": {
@@ -66,25 +66,34 @@
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-12-25T17:56:19.961006"
+      "trump_mentions": [
+        {
+          "headline": "President Donald Trump's 3 Largest Stock Holdings: The 2 Stocks I'd Buy and 1 I'd Hold",
+          "date": "2026-12-30 07:20",
+          "summary": "President Trump's investment team is betting big on a few tech leaders, and I'd be buying these two top stocks alongside him.",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        }
+      ],
+      "scanned_at": "2026-12-30T18:42:32.902006"
     },
     "NVDA": {
       "insider_signal": {
         "ticker": "NVDA",
         "days_back": 60,
         "open_market_buys": 0,
-        "open_market_sells": 10,
-        "compensation_grants": 0,
-        "net_open_market_value": -20407797.1,
-        "net_open_market_fmt": "-$20.4M",
+        "open_market_sells": 8,
+        "compensation_grants": 2,
+        "net_open_market_value": -10570642.38,
+        "net_open_market_fmt": "-$10.6M",
         "largest_single_transaction": {
-          "name": "Kress Colette",
+          "name": "Teter Timothy S.",
           "direction": "sell",
-          "dollar_value": 5290496.4,
-          "dollar_fmt": "$5.3M",
+          "dollar_value": 4641456.12,
+          "dollar_fmt": "$4.6M",
           "date": "2026-12-09",
-          "shares_traded": 40740,
+          "shares_traded": 35742,
           "price_per_share": 129.86,
           "transaction_code": ""
         },
@@ -168,33 +177,13 @@
             "shares_traded": 35742,
             "price_per_share": 129.86,
             "transaction_code": ""
-          },
-          {
-            "name": "Kress Colette",
-            "direction": "sell",
-            "dollar_value": 5290496.4,
-            "dollar_fmt": "$5.3M",
-            "date": "2026-12-09",
-            "shares_traded": 40740,
-            "price_per_share": 129.86,
-            "transaction_code": ""
-          },
-          {
-            "name": "Shoquist Debora",
-            "direction": "sell",
-            "dollar_value": 4546658.32,
-            "dollar_fmt": "$4.5M",
-            "date": "2026-12-09",
-            "shares_traded": 35012,
-            "price_per_share": 129.86,
-            "transaction_code": ""
           }
         ],
         "signal_strength": "strong_sell",
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-25T17:56:20.656705"
+      "scanned_at": "2026-12-30T18:42:34.188803"
     },
     "MSFT": {
       "insider_signal": {
@@ -230,17 +219,8 @@
         "signal_strength": "sell",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "Trump Moves to Curb White-Collar Job Offshoring, Puts Kroger, Microsoft Under Scrutiny",
-          "date": "2026-12-25 04:42",
-          "summary": "President Donald Trump signed a presidential memorandum on Thursday directing his administration to identify measures that could discourage or prohibit white-collar job offshoring by federal contracto",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        }
-      ],
-      "scanned_at": "2026-12-25T17:56:21.360138"
+      "trump_mentions": [],
+      "scanned_at": "2026-12-30T18:42:35.304901"
     },
     "MU": {
       "insider_signal": {
@@ -296,17 +276,8 @@
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound",
-          "date": "2026-12-24 20:36",
-          "summary": "“I’m not going to do a veto,” President Trump told NBC News.",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "negative"
-        }
-      ],
-      "scanned_at": "2026-12-25T17:56:22.057482"
+      "trump_mentions": [],
+      "scanned_at": "2026-12-30T18:42:36.364971"
     },
     "GOOGL": {
       "insider_signal": {
@@ -323,7 +294,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-25T17:56:22.748392"
+      "scanned_at": "2026-12-30T18:42:37.518647"
     },
     "META": {
       "insider_signal": {
@@ -430,7 +401,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-25T17:56:23.500320"
+      "scanned_at": "2026-12-30T18:42:38.747916"
     },
     "AMZN": {
       "insider_signal": {
@@ -546,17 +517,8 @@
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "‘Not Doing Much Damage’: Trump Downplays Reports of Nvidia Chips Powering Iranian Drones Used Against US Troops",
-          "date": "2026-12-24 22:19",
-          "summary": "Trump says Nvidia chips found in Iranian drones are ineffective, as reports raise concerns over U.S. export controls and smuggling networks.",
-          "source": "Benzinga",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        }
-      ],
-      "scanned_at": "2026-12-25T17:56:24.214325"
+      "trump_mentions": [],
+      "scanned_at": "2026-12-30T18:42:39.840568"
     },
     "TSLA": {
       "insider_signal": {
@@ -643,7 +605,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-25T17:56:24.895049"
+      "scanned_at": "2026-12-30T18:42:40.898538"
     },
     "LLY": {
       "insider_signal": {
@@ -710,7 +672,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-25T17:56:25.503473"
+      "scanned_at": "2026-12-30T18:42:41.922036"
     },
     "UNH": {
       "insider_signal": {
@@ -727,7 +689,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-25T17:56:26.103003"
+      "scanned_at": "2026-12-30T18:42:42.887609"
     },
     "JPM": {
       "insider_signal": {
@@ -744,25 +706,25 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-25T17:56:26.739539"
+      "scanned_at": "2026-12-30T18:42:44.003882"
     },
     "GS": {
       "insider_signal": {
         "ticker": "GS",
         "days_back": 60,
         "open_market_buys": 0,
-        "open_market_sells": 9,
+        "open_market_sells": 2,
         "compensation_grants": 0,
-        "net_open_market_value": -11401696.57,
-        "net_open_market_fmt": "-$11.4M",
+        "net_open_market_value": -243696.6,
+        "net_open_market_fmt": "-$244K",
         "largest_single_transaction": {
-          "name": "SOLOMON DAVID M",
+          "name": "LESLIE ERICKA T",
           "direction": "sell",
-          "dollar_value": 8358933.26,
-          "dollar_fmt": "$8.4M",
-          "date": "2026-10-27",
-          "shares_traded": 9181,
-          "price_per_share": 910.46,
+          "dollar_value": 226626.12,
+          "dollar_fmt": "$227K",
+          "date": "2026-11-27",
+          "shares_traded": 279,
+          "price_per_share": 812.28,
           "transaction_code": ""
         },
         "notable_transactions": [
@@ -775,63 +737,13 @@
             "shares_traded": 279,
             "price_per_share": 812.28,
             "transaction_code": ""
-          },
-          {
-            "name": "LESLIE ERICKA T",
-            "direction": "sell",
-            "dollar_value": 92628.0,
-            "dollar_fmt": "$93K",
-            "date": "2026-10-28",
-            "shares_traded": 100,
-            "price_per_share": 926.28,
-            "transaction_code": ""
-          },
-          {
-            "name": "LESLIE ERICKA T",
-            "direction": "sell",
-            "dollar_value": 52909.34,
-            "dollar_fmt": "$53K",
-            "date": "2026-10-27",
-            "shares_traded": 58,
-            "price_per_share": 912.23,
-            "transaction_code": ""
-          },
-          {
-            "name": "SOLOMON DAVID M",
-            "direction": "sell",
-            "dollar_value": 398592.07,
-            "dollar_fmt": "$399K",
-            "date": "2026-10-27",
-            "shares_traded": 437,
-            "price_per_share": 912.11,
-            "transaction_code": ""
-          },
-          {
-            "name": "SOLOMON DAVID M",
-            "direction": "sell",
-            "dollar_value": 2171169.18,
-            "dollar_fmt": "$2.2M",
-            "date": "2026-10-27",
-            "shares_traded": 2382,
-            "price_per_share": 911.49,
-            "transaction_code": ""
-          },
-          {
-            "name": "SOLOMON DAVID M",
-            "direction": "sell",
-            "dollar_value": 8358933.26,
-            "dollar_fmt": "$8.4M",
-            "date": "2026-10-27",
-            "shares_traded": 9181,
-            "price_per_share": 910.46,
-            "transaction_code": ""
           }
         ],
-        "signal_strength": "strong_sell",
+        "signal_strength": "sell",
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-25T17:56:27.361060"
+      "scanned_at": "2026-12-30T18:42:44.991515"
     },
     "XOM": {
       "insider_signal": {
@@ -917,8 +829,17 @@
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-12-25T17:56:28.026198"
+      "trump_mentions": [
+        {
+          "headline": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
+          "date": "2026-12-29 23:00",
+          "summary": "Reliance, ONGC, and Repsol aim to boost production at a Venezuelan oil block from 7,000 to 210,000 bpd, aligning with U.S. efforts to counter China’s influence.",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        }
+      ],
+      "scanned_at": "2026-12-30T18:42:45.919217"
     },
     "CVX": {
       "insider_signal": {
@@ -945,25 +866,33 @@
       },
       "trump_mentions": [
         {
-          "headline": "Trump's Iran Decision Reveals Trouble for Energy Stocks",
-          "date": "2026-12-24 17:08",
-          "summary": "A deeper market imbalance could complicate oil's 2027 outlook.",
+          "headline": "Trump’s Energy Secretary Sees Gas “Well Below $3 a Gallon.” That’s a Squeeze on Exxon and Chevron",
+          "date": "2026-12-29 13:37",
+          "summary": "Key TakeawaysEnergy Secretary Chris Wright says the US will expand refining capacity and gasoline could fall “well below $3 a gallon” if there are fewer conflicts, and President Trump just signed a fa",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "headline": "Trump’s Permitting Law Cuts Upstream Oil Producers’ Value 7.1%, Economists Find. So Where Does That Leave Exxon?",
+          "date": "2026-12-29 12:31",
+          "summary": "Key TakeawaysA new study of 521 energy companies finds the permitting law Trump is touting cuts upstream oil producers’ value by 7. 1%, while renewable power generators gain 4.",
           "source": "Yahoo",
           "keyword_matched": "trump",
           "sentiment_hint": "neutral"
         }
       ],
-      "scanned_at": "2026-12-25T17:56:28.637127"
+      "scanned_at": "2026-12-30T18:42:47.019985"
     },
     "CAT": {
       "insider_signal": {
         "ticker": "CAT",
         "days_back": 60,
-        "open_market_buys": 6,
+        "open_market_buys": 10,
         "open_market_sells": 0,
         "compensation_grants": 0,
-        "net_open_market_value": 867626.99,
-        "net_open_market_fmt": "+$868K",
+        "net_open_market_value": 906486.47,
+        "net_open_market_fmt": "+$906K",
         "largest_single_transaction": {
           "name": "Fish James C Jr",
           "direction": "buy",
@@ -1000,7 +929,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-25T17:56:29.429533"
+      "scanned_at": "2026-12-30T18:42:48.065731"
     },
     "GE": {
       "insider_signal": {
@@ -1076,17 +1005,8 @@
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "Trump Thanks Air India for Buying Boeing Dreamliners, Calls Plane Maker 'a Great American Company'",
-          "date": "2026-12-23 23:22",
-          "summary": "Trump praised Air India for buying Boeing jets as the airline prepares to upgrade its Mumbai-New York routes with new Dreamliners.",
-          "source": "Benzinga",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        }
-      ],
-      "scanned_at": "2026-12-25T17:56:30.062013"
+      "trump_mentions": [],
+      "scanned_at": "2026-12-30T18:42:49.081259"
     },
     "WMT": {
       "insider_signal": {
@@ -1184,31 +1104,15 @@
       },
       "trump_mentions": [
         {
-          "headline": "Farm Bill Winners and Losers: 10 Stocks Set to Move After Trump’s Signature",
-          "date": "2026-12-24 10:59",
-          "summary": "Trump signs $1.4T 2026 farm bill, expanding year-round E15 sales, raising farm loan limits, adding beef labels and delaying state SNAP costs.",
-          "source": "Benzinga",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "headline": "Target Stock Is Up 64% This Year — Store Makeover Pays Off, But $1.3B Tariff Windfall Clouds 2027",
-          "date": "2026-12-24 09:37",
-          "summary": "Target’s sales rebound, but tariff refunds and rising costs loom.",
-          "source": "Yahoo",
-          "keyword_matched": "tariff",
-          "sentiment_hint": "negative"
-        },
-        {
           "headline": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
-          "date": "2026-12-24 05:01",
-          "summary": "Sen. Elizabeth Warren said big retailers are misleading shoppers with holiday sales while keeping tariff refunds consumers helped pay for.",
-          "source": "Benzinga",
+          "date": "2026-12-30 00:30",
+          "summary": "Quick Read Sen. Elizabeth Warren is criticizing Amazon and other major retailers for keeping tariff refunds rather than returning the savings to customers who paid higher prices while the tariffs were",
+          "source": "Yahoo",
           "keyword_matched": "tariff",
           "sentiment_hint": "negative"
         }
       ],
-      "scanned_at": "2026-12-25T17:56:30.667757"
+      "scanned_at": "2026-12-30T18:42:50.084960"
     },
     "COST": {
       "insider_signal": {
@@ -1286,39 +1190,15 @@
       },
       "trump_mentions": [
         {
-          "headline": "Costco says it’s slashing prices after tariff refunds to help strapped consumers. Which items can you snag on the cheap?",
-          "date": "2026-12-24 11:00",
-          "summary": "“We’re trying to invest in the items that have the most impact on members and trying to put dollars back into things that can help the consumer.”",
-          "source": "Yahoo",
-          "keyword_matched": "tariff",
-          "sentiment_hint": "negative"
-        },
-        {
-          "headline": "Target Stock Is Up 64% This Year — Store Makeover Pays Off, But $1.3B Tariff Windfall Clouds 2027",
-          "date": "2026-12-24 09:37",
-          "summary": "Target’s sales rebound, but tariff refunds and rising costs loom.",
-          "source": "Yahoo",
-          "keyword_matched": "tariff",
-          "sentiment_hint": "negative"
-        },
-        {
           "headline": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
-          "date": "2026-12-24 05:01",
-          "summary": "Sen. Elizabeth Warren said big retailers are misleading shoppers with holiday sales while keeping tariff refunds consumers helped pay for.",
-          "source": "Benzinga",
-          "keyword_matched": "tariff",
-          "sentiment_hint": "negative"
-        },
-        {
-          "headline": "Costco Is Giving Shoppers Most of Its $489 Million in Tariff Refunds. Charlie Munger Told Shareholders in 2011 Why That Creates ‘Ferocious Customer Loyalty’",
-          "date": "2026-12-23 10:43",
-          "summary": "Costco has collected $489 million in tariff refunds and is giving most of it to shoppers in lower prices. Charlie Munger described that habit in 2011. For a holder of 100 shares the whole refund is ab",
+          "date": "2026-12-30 00:30",
+          "summary": "Quick Read Sen. Elizabeth Warren is criticizing Amazon and other major retailers for keeping tariff refunds rather than returning the savings to customers who paid higher prices while the tariffs were",
           "source": "Yahoo",
           "keyword_matched": "tariff",
           "sentiment_hint": "negative"
         }
       ],
-      "scanned_at": "2026-12-25T17:56:31.364971"
+      "scanned_at": "2026-12-30T18:42:51.083151"
     },
     "FCX": {
       "insider_signal": {
@@ -1334,8 +1214,25 @@
         "signal_strength": "neutral",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-12-25T17:56:32.046516"
+      "trump_mentions": [
+        {
+          "headline": "Freeport Stock Is 36% Off Its High With a 15% Copper Tariff Hanging Over New Year’s",
+          "date": "2026-12-28 15:12",
+          "summary": "Copper hit record highs this year, yet Freeport shareholders have almost nothing to show for it. A looming tariff decision grabs the headlines, but a troubled Indonesian mine may decide whether the st",
+          "source": "Yahoo",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "negative"
+        },
+        {
+          "headline": "Copper Prices Face a 2027 Tariff Test as Million-Ton US Stockpile Starves China",
+          "date": "2026-12-27 12:00",
+          "summary": "Over 1 million metric tons of copper sit in U.S. vaults ahead of a proposed Jan. 1 tariff, starving China and splitting Wall Street on copper prices.",
+          "source": "Benzinga",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "negative"
+        }
+      ],
+      "scanned_at": "2026-12-30T18:42:52.038297"
     },
     "NEE": {
       "insider_signal": {
@@ -1371,8 +1268,17 @@
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-12-25T17:56:32.646223"
+      "trump_mentions": [
+        {
+          "headline": "Trump’s Permitting Law Cuts Upstream Oil Producers’ Value 7.1%, Economists Find. So Where Does That Leave Exxon?",
+          "date": "2026-12-29 12:31",
+          "summary": "Key TakeawaysA new study of 521 energy companies finds the permitting law Trump is touting cuts upstream oil producers’ value by 7. 1%, while renewable power generators gain 4.",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        }
+      ],
+      "scanned_at": "2026-12-30T18:42:53.019409"
     },
     "PLD": {
       "insider_signal": {
@@ -1408,17 +1314,8 @@
         "signal_strength": "strong_buy",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "3 Industrial REITs for 2027 as Tariffs Drive US Supply-Chain Shifts",
-          "date": "2026-12-21 15:12",
-          "summary": "Three industrial REITs offer distinct exposure to 2027 supply-chain shifts, with leasing strength, development pipelines and financial flexibility in focus.",
-          "source": "Yahoo",
-          "keyword_matched": "tariff",
-          "sentiment_hint": "neutral"
-        }
-      ],
-      "scanned_at": "2026-12-25T17:56:33.317873"
+      "trump_mentions": [],
+      "scanned_at": "2026-12-30T18:42:53.989242"
     }
   }
 }
