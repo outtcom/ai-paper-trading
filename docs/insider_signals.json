@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "last_notified_date": "2026-12-30",
+  "date": "2026-12-31",
+  "last_notified_date": "2026-12-31",
   "signals": {
     "AAPL": {
       "insider_signal": {
@@ -66,17 +66,8 @@
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "President Donald Trump's 3 Largest Stock Holdings: The 2 Stocks I'd Buy and 1 I'd Hold",
-          "date": "2026-12-30 07:20",
-          "summary": "President Trump's investment team is betting big on a few tech leaders, and I'd be buying these two top stocks alongside him.",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        }
-      ],
-      "scanned_at": "2026-12-30T18:42:32.902006"
+      "trump_mentions": [],
+      "scanned_at": "2026-12-31T19:00:34.844579"
     },
     "NVDA": {
       "insider_signal": {
@@ -183,7 +174,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-30T18:42:34.188803"
+      "scanned_at": "2026-12-31T19:00:37.737396"
     },
     "MSFT": {
       "insider_signal": {
@@ -220,7 +211,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-30T18:42:35.304901"
+      "scanned_at": "2026-12-31T19:00:39.855998"
     },
     "MU": {
       "insider_signal": {
@@ -277,7 +268,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-30T18:42:36.364971"
+      "scanned_at": "2026-12-31T19:00:42.179492"
     },
     "GOOGL": {
       "insider_signal": {
@@ -294,7 +285,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-30T18:42:37.518647"
+      "scanned_at": "2026-12-31T19:00:44.584027"
     },
     "META": {
       "insider_signal": {
@@ -401,7 +392,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-30T18:42:38.747916"
+      "scanned_at": "2026-12-31T19:00:46.535628"
     },
     "AMZN": {
       "insider_signal": {
@@ -518,7 +509,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-30T18:42:39.840568"
+      "scanned_at": "2026-12-31T19:00:48.975427"
     },
     "TSLA": {
       "insider_signal": {
@@ -604,8 +595,25 @@
         "signal_strength": "strong_buy",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-12-30T18:42:40.898538"
+      "trump_mentions": [
+        {
+          "headline": "Top Midday Stories: Trump Signs China Vehicle Ban, Imposes 15% Tariff on Copper Imports; Anthropic Targeted by Hackers",
+          "date": "2026-12-31 16:23",
+          "summary": "All three major US stock indexes were down in late-morning trading on the last day of the year, whil",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "negative"
+        },
+        {
+          "headline": "3 US Auto Stocks to Watch After Trump's 15-Year Chinese Car Ban",
+          "date": "2026-12-31 14:52",
+          "summary": "3 US auto stocks to watch after Trump's 15-year Chinese car ban. Each gains a shielded home market but keeps China risk.",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "negative"
+        }
+      ],
+      "scanned_at": "2026-12-31T19:00:50.474129"
     },
     "LLY": {
       "insider_signal": {
@@ -672,7 +680,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-30T18:42:41.922036"
+      "scanned_at": "2026-12-31T19:00:51.903731"
     },
     "UNH": {
       "insider_signal": {
@@ -689,7 +697,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-30T18:42:42.887609"
+      "scanned_at": "2026-12-31T19:00:53.295667"
     },
     "JPM": {
       "insider_signal": {
@@ -706,7 +714,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-30T18:42:44.003882"
+      "scanned_at": "2026-12-31T19:00:55.151591"
     },
     "GS": {
       "insider_signal": {
@@ -743,7 +751,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-30T18:42:44.991515"
+      "scanned_at": "2026-12-31T19:00:56.392154"
     },
     "XOM": {
       "insider_signal": {
@@ -839,7 +847,7 @@
           "sentiment_hint": "neutral"
         }
       ],
-      "scanned_at": "2026-12-30T18:42:45.919217"
+      "scanned_at": "2026-12-31T19:00:57.573393"
     },
     "CVX": {
       "insider_signal": {
@@ -864,25 +872,8 @@
         "signal_strength": "neutral",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "Trump’s Energy Secretary Sees Gas “Well Below $3 a Gallon.” That’s a Squeeze on Exxon and Chevron",
-          "date": "2026-12-29 13:37",
-          "summary": "Key TakeawaysEnergy Secretary Chris Wright says the US will expand refining capacity and gasoline could fall “well below $3 a gallon” if there are fewer conflicts, and President Trump just signed a fa",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "headline": "Trump’s Permitting Law Cuts Upstream Oil Producers’ Value 7.1%, Economists Find. So Where Does That Leave Exxon?",
-          "date": "2026-12-29 12:31",
-          "summary": "Key TakeawaysA new study of 521 energy companies finds the permitting law Trump is touting cuts upstream oil producers’ value by 7. 1%, while renewable power generators gain 4.",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        }
-      ],
-      "scanned_at": "2026-12-30T18:42:47.019985"
+      "trump_mentions": [],
+      "scanned_at": "2026-12-31T19:00:58.627153"
     },
     "CAT": {
       "insider_signal": {
@@ -929,7 +920,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-30T18:42:48.065731"
+      "scanned_at": "2026-12-31T19:00:59.438594"
     },
     "GE": {
       "insider_signal": {
@@ -1006,7 +997,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-30T18:42:49.081259"
+      "scanned_at": "2026-12-31T19:01:00.750189"
     },
     "WMT": {
       "insider_signal": {
@@ -1104,15 +1095,15 @@
       },
       "trump_mentions": [
         {
-          "headline": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
-          "date": "2026-12-30 00:30",
-          "summary": "Quick Read Sen. Elizabeth Warren is criticizing Amazon and other major retailers for keeping tariff refunds rather than returning the savings to customers who paid higher prices while the tariffs were",
+          "headline": "Trump’s FTC Orders Walmart to Explain How It Uses Shopper Data in Pricing. That’s a Check on Walmart’s Margin Story",
+          "date": "2026-12-31 02:02",
+          "summary": "Key TakeawaysWalmart (WMT) closed at $123. 30 on December 30.",
           "source": "Yahoo",
-          "keyword_matched": "tariff",
-          "sentiment_hint": "negative"
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
         }
       ],
-      "scanned_at": "2026-12-30T18:42:50.084960"
+      "scanned_at": "2026-12-31T19:01:03.004447"
     },
     "COST": {
       "insider_signal": {
@@ -1190,6 +1181,14 @@
       },
       "trump_mentions": [
         {
+          "headline": "Costco (COST) Stock May Look Fully Priced Following Tariff Refund Price Cuts",
+          "date": "2026-12-30 22:06",
+          "summary": "Costco Wholesale has delivered strong multi year gains for shareholders, even as its warehouses keep leaning into low prices and membership value. With the stock now trading around US$1,056.83, the qu",
+          "source": "Yahoo",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "negative"
+        },
+        {
           "headline": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
           "date": "2026-12-30 00:30",
           "summary": "Quick Read Sen. Elizabeth Warren is criticizing Amazon and other major retailers for keeping tariff refunds rather than returning the savings to customers who paid higher prices while the tariffs were",
@@ -1198,7 +1197,7 @@
           "sentiment_hint": "negative"
         }
       ],
-      "scanned_at": "2026-12-30T18:42:51.083151"
+      "scanned_at": "2026-12-31T19:01:05.627850"
     },
     "FCX": {
       "insider_signal": {
@@ -1216,23 +1215,71 @@
       },
       "trump_mentions": [
         {
-          "headline": "Freeport Stock Is 36% Off Its High With a 15% Copper Tariff Hanging Over New Year’s",
-          "date": "2026-12-28 15:12",
-          "summary": "Copper hit record highs this year, yet Freeport shareholders have almost nothing to show for it. A looming tariff decision grabs the headlines, but a troubled Indonesian mine may decide whether the st",
+          "headline": "Copper prices jump after Trump imposes new tariff",
+          "date": "2026-12-31 16:34",
+          "summary": "Trump ordered a 15% tariff on refined copper imports, rising to 30% in 2028.",
           "source": "Yahoo",
-          "keyword_matched": "tariff",
+          "keyword_matched": "trump",
           "sentiment_hint": "negative"
         },
         {
-          "headline": "Copper Prices Face a 2027 Tariff Test as Million-Ton US Stockpile Starves China",
-          "date": "2026-12-27 12:00",
-          "summary": "Over 1 million metric tons of copper sit in U.S. vaults ahead of a proposed Jan. 1 tariff, starving China and splitting Wall Street on copper prices.",
-          "source": "Benzinga",
+          "headline": "Trekor Metals Soars 14%, Freeport Up 9% as Trump’s 15% Copper Tariff Lifts Miners",
+          "date": "2026-12-31 16:19",
+          "summary": "Key TakeawaysTrekor Metals stock jumped 24% after President Trump put a 15% tariff on refined copper imports. Freeport-McMoRan and Southern Copper rose too.",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "negative"
+        },
+        {
+          "headline": "Copper miners rally as Trump tariff surprise sends prices soaring",
+          "date": "2026-12-31 15:29",
+          "summary": "Copper stocks rallied on Thursday after President Donald Trump announced a 15% tariff on refined copper imports into the US, sending domestic copper prices sharply higher and giving investors fresh re",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "positive"
+        },
+        {
+          "headline": "Copper Stocks Rally as Trump Imposes Tariffs on Refined Copper Imports",
+          "date": "2026-12-31 14:40",
+          "summary": "US-listed shares of copper miners rallied Thursday after President Donald Trump imposed a 15% tariff",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "positive"
+        },
+        {
+          "headline": "Trump’s Tariff Flipped Copper’s Whole Year in One Night",
+          "date": "2026-12-31 12:37",
+          "summary": "Copper was headed for its first losing year since 2022 until a late-night signature changed the math. Now a widening gap between New York and London prices raises a harder question: who actually profi",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "negative"
+        },
+        {
+          "headline": "Copper Is Next. Here’s What Tariffs Did to Steel and Aluminum Stocks",
+          "date": "2026-12-31 12:02",
+          "summary": "Steel and aluminum faced the same 50% tariff, yet one group of stocks soared while the other collapsed. Before copper's new duties hit the market, see which side of that split Freeport-McMoRan could l",
+          "source": "Yahoo",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
+          "date": "2026-12-31 07:52",
+          "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+          "source": "CNBC",
+          "keyword_matched": "trump",
+          "sentiment_hint": "positive"
+        },
+        {
+          "headline": "Global copper stocks soar as U.S. tariff decision lifts metal prices",
+          "date": "2026-12-31 06:02",
+          "summary": "Investing.com -- Global copper stocks rallied on Thursday after U.S. President Donald Trump finalized tariffs on refined copper imports, sending international metal prices sharply higher and reviving ",
+          "source": "Yahoo",
           "keyword_matched": "tariff",
           "sentiment_hint": "negative"
         }
       ],
-      "scanned_at": "2026-12-30T18:42:52.038297"
+      "scanned_at": "2026-12-31T19:01:07.679072"
     },
     "NEE": {
       "insider_signal": {
@@ -1278,7 +1325,7 @@
           "sentiment_hint": "neutral"
         }
       ],
-      "scanned_at": "2026-12-30T18:42:53.019409"
+      "scanned_at": "2026-12-31T19:01:08.904787"
     },
     "PLD": {
       "insider_signal": {
@@ -1315,7 +1362,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-30T18:42:53.989242"
+      "scanned_at": "2026-12-31T19:01:10.535414"
     }
   }
 }
