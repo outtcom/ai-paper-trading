@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "last_notified_date": "2026-12-31",
+  "date": "2027-01-01",
+  "last_notified_date": "2027-01-01",
   "signals": {
     "AAPL": {
       "insider_signal": {
@@ -9,7 +9,7 @@
         "open_market_buys": 0,
         "open_market_sells": 6,
         "compensation_grants": 4,
-        "net_open_market_value": -7884885.46,
+        "net_open_market_value": -7898413.4,
         "net_open_market_fmt": "-$7.9M",
         "largest_single_transaction": {
           "name": "Newstead Jennifer",
@@ -22,6 +22,16 @@
           "transaction_code": ""
         },
         "notable_transactions": [
+          {
+            "name": "Newstead Jennifer",
+            "direction": "sell",
+            "dollar_value": 853715.2,
+            "dollar_fmt": "$854K",
+            "date": "2026-12-29",
+            "shares_traded": 2480,
+            "price_per_share": 344.24,
+            "transaction_code": ""
+          },
           {
             "name": "Newstead Jennifer",
             "direction": "sell",
@@ -51,23 +61,13 @@
             "shares_traded": 2398,
             "price_per_share": 332.42,
             "transaction_code": ""
-          },
-          {
-            "name": "Newstead Jennifer",
-            "direction": "sell",
-            "dollar_value": 840187.26,
-            "dollar_fmt": "$840K",
-            "date": "2026-12-08",
-            "shares_traded": 2398,
-            "price_per_share": 350.37,
-            "transaction_code": ""
           }
         ],
         "signal_strength": "strong_sell",
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-31T19:00:34.844579"
+      "scanned_at": "2027-01-01T19:01:25.192963"
     },
     "NVDA": {
       "insider_signal": {
@@ -173,8 +173,17 @@
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-12-31T19:00:37.737396"
+      "trump_mentions": [
+        {
+          "headline": "Trump’s Best Big Stock Buy of 2026 Nearly Tripled",
+          "date": "2027-01-01 17:43",
+          "summary": "One disclosed purchase in the president's accounts left dozens of others behind, yet the stock has since shed a third of its peak value. Does the AI server boom still have room to run, or has the easy",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        }
+      ],
+      "scanned_at": "2027-01-01T19:01:26.367179"
     },
     "MSFT": {
       "insider_signal": {
@@ -211,7 +220,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-31T19:00:39.855998"
+      "scanned_at": "2027-01-01T19:01:27.469279"
     },
     "MU": {
       "insider_signal": {
@@ -268,7 +277,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-31T19:00:42.179492"
+      "scanned_at": "2027-01-01T19:01:28.533542"
     },
     "GOOGL": {
       "insider_signal": {
@@ -285,7 +294,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-31T19:00:44.584027"
+      "scanned_at": "2027-01-01T19:01:29.772981"
     },
     "META": {
       "insider_signal": {
@@ -294,19 +303,59 @@
         "open_market_buys": 0,
         "open_market_sells": 10,
         "compensation_grants": 0,
-        "net_open_market_value": -2069728.12,
+        "net_open_market_value": -2126828.82,
         "net_open_market_fmt": "-$2.1M",
         "largest_single_transaction": {
           "name": "Olivan Javier",
           "direction": "sell",
-          "dollar_value": 606825,
+          "dollar_value": 607469.49,
           "dollar_fmt": "$607K",
-          "date": "2026-12-21",
+          "date": "2026-12-28",
           "shares_traded": 837,
-          "price_per_share": 725,
+          "price_per_share": 725.77,
           "transaction_code": ""
         },
         "notable_transactions": [
+          {
+            "name": "Olivan Javier",
+            "direction": "sell",
+            "dollar_value": 296114.16,
+            "dollar_fmt": "$296K",
+            "date": "2026-12-28",
+            "shares_traded": 408,
+            "price_per_share": 725.77,
+            "transaction_code": ""
+          },
+          {
+            "name": "Olivan Javier",
+            "direction": "sell",
+            "dollar_value": 59513.14,
+            "dollar_fmt": "$60K",
+            "date": "2026-12-28",
+            "shares_traded": 82,
+            "price_per_share": 725.77,
+            "transaction_code": ""
+          },
+          {
+            "name": "Olivan Javier",
+            "direction": "sell",
+            "dollar_value": 59513.14,
+            "dollar_fmt": "$60K",
+            "date": "2026-12-28",
+            "shares_traded": 82,
+            "price_per_share": 725.77,
+            "transaction_code": ""
+          },
+          {
+            "name": "Olivan Javier",
+            "direction": "sell",
+            "dollar_value": 607469.49,
+            "dollar_fmt": "$607K",
+            "date": "2026-12-28",
+            "shares_traded": 837,
+            "price_per_share": 725.77,
+            "transaction_code": ""
+          },
           {
             "name": "Olivan Javier",
             "direction": "sell",
@@ -346,53 +395,22 @@
             "shares_traded": 837,
             "price_per_share": 725,
             "transaction_code": ""
-          },
-          {
-            "name": "Olivan Javier",
-            "direction": "sell",
-            "dollar_value": 280222.56,
-            "dollar_fmt": "$280K",
-            "date": "2026-12-14",
-            "shares_traded": 408,
-            "price_per_share": 686.82,
-            "transaction_code": ""
-          },
-          {
-            "name": "Olivan Javier",
-            "direction": "sell",
-            "dollar_value": 56319.24,
-            "dollar_fmt": "$56K",
-            "date": "2026-12-14",
-            "shares_traded": 82,
-            "price_per_share": 686.82,
-            "transaction_code": ""
-          },
-          {
-            "name": "Olivan Javier",
-            "direction": "sell",
-            "dollar_value": 56319.24,
-            "dollar_fmt": "$56K",
-            "date": "2026-12-14",
-            "shares_traded": 82,
-            "price_per_share": 686.82,
-            "transaction_code": ""
-          },
-          {
-            "name": "Olivan Javier",
-            "direction": "sell",
-            "dollar_value": 574868.34,
-            "dollar_fmt": "$575K",
-            "date": "2026-12-14",
-            "shares_traded": 837,
-            "price_per_share": 686.82,
-            "transaction_code": ""
           }
         ],
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [],
-      "scanned_at": "2026-12-31T19:00:46.535628"
+      "trump_mentions": [
+        {
+          "headline": "Trump Media Is Up 4% Today but Still Down 87% in 2026 After the Nuclear Fusion Pivot. What Will It Take to Get DJT Stock Back to $2?",
+          "date": "2026-12-31 18:55",
+          "summary": "Trump Media shares have cratered since the fusion pivot, and a doubled share count looms. Three levers could decide whether DJT ever reclaims its December footing, and one of them hinges on how TAE's ",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "neutral"
+        }
+      ],
+      "scanned_at": "2027-01-01T19:01:30.979206"
     },
     "AMZN": {
       "insider_signal": {
@@ -509,7 +527,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-31T19:00:48.975427"
+      "scanned_at": "2027-01-01T19:01:32.049246"
     },
     "TSLA": {
       "insider_signal": {
@@ -595,25 +613,8 @@
         "signal_strength": "strong_buy",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "Top Midday Stories: Trump Signs China Vehicle Ban, Imposes 15% Tariff on Copper Imports; Anthropic Targeted by Hackers",
-          "date": "2026-12-31 16:23",
-          "summary": "All three major US stock indexes were down in late-morning trading on the last day of the year, whil",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "negative"
-        },
-        {
-          "headline": "3 US Auto Stocks to Watch After Trump's 15-Year Chinese Car Ban",
-          "date": "2026-12-31 14:52",
-          "summary": "3 US auto stocks to watch after Trump's 15-year Chinese car ban. Each gains a shielded home market but keeps China risk.",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "negative"
-        }
-      ],
-      "scanned_at": "2026-12-31T19:00:50.474129"
+      "trump_mentions": [],
+      "scanned_at": "2027-01-01T19:01:33.202507"
     },
     "LLY": {
       "insider_signal": {
@@ -680,7 +681,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-31T19:00:51.903731"
+      "scanned_at": "2027-01-01T19:01:34.218008"
     },
     "UNH": {
       "insider_signal": {
@@ -697,7 +698,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-31T19:00:53.295667"
+      "scanned_at": "2027-01-01T19:01:35.235554"
     },
     "JPM": {
       "insider_signal": {
@@ -714,7 +715,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-31T19:00:55.151591"
+      "scanned_at": "2027-01-01T19:01:36.289174"
     },
     "GS": {
       "insider_signal": {
@@ -751,7 +752,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-31T19:00:56.392154"
+      "scanned_at": "2027-01-01T19:01:37.368511"
     },
     "XOM": {
       "insider_signal": {
@@ -837,17 +838,8 @@
         "signal_strength": "strong_sell",
         "error": null
       },
-      "trump_mentions": [
-        {
-          "headline": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
-          "date": "2026-12-29 23:00",
-          "summary": "Reliance, ONGC, and Repsol aim to boost production at a Venezuelan oil block from 7,000 to 210,000 bpd, aligning with U.S. efforts to counter China’s influence.",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "neutral"
-        }
-      ],
-      "scanned_at": "2026-12-31T19:00:57.573393"
+      "trump_mentions": [],
+      "scanned_at": "2027-01-01T19:01:38.286615"
     },
     "CVX": {
       "insider_signal": {
@@ -873,25 +865,25 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-31T19:00:58.627153"
+      "scanned_at": "2027-01-01T19:01:39.472706"
     },
     "CAT": {
       "insider_signal": {
         "ticker": "CAT",
         "days_back": 60,
-        "open_market_buys": 10,
+        "open_market_buys": 9,
         "open_market_sells": 0,
         "compensation_grants": 0,
-        "net_open_market_value": 906486.47,
-        "net_open_market_fmt": "+$906K",
+        "net_open_market_value": 286096.47,
+        "net_open_market_fmt": "+$286K",
         "largest_single_transaction": {
-          "name": "Fish James C Jr",
+          "name": "MacLennan David",
           "direction": "buy",
-          "dollar_value": 620390.0,
-          "dollar_fmt": "$620K",
-          "date": "2026-11-02",
-          "shares_traded": 1000,
-          "price_per_share": 620.39,
+          "dollar_value": 208635.0,
+          "dollar_fmt": "$209K",
+          "date": "2026-11-12",
+          "shares_traded": 350,
+          "price_per_share": 596.1,
           "transaction_code": ""
         },
         "notable_transactions": [
@@ -904,23 +896,13 @@
             "shares_traded": 350,
             "price_per_share": 596.1,
             "transaction_code": ""
-          },
-          {
-            "name": "Fish James C Jr",
-            "direction": "buy",
-            "dollar_value": 620390.0,
-            "dollar_fmt": "$620K",
-            "date": "2026-11-02",
-            "shares_traded": 1000,
-            "price_per_share": 620.39,
-            "transaction_code": ""
           }
         ],
         "signal_strength": "strong_buy",
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-31T19:00:59.438594"
+      "scanned_at": "2027-01-01T19:01:40.513467"
     },
     "GE": {
       "insider_signal": {
@@ -997,7 +979,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-31T19:01:00.750189"
+      "scanned_at": "2027-01-01T19:01:41.658762"
     },
     "WMT": {
       "insider_signal": {
@@ -1103,7 +1085,7 @@
           "sentiment_hint": "neutral"
         }
       ],
-      "scanned_at": "2026-12-31T19:01:03.004447"
+      "scanned_at": "2027-01-01T19:01:42.650308"
     },
     "COST": {
       "insider_signal": {
@@ -1187,17 +1169,9 @@
           "source": "Yahoo",
           "keyword_matched": "tariff",
           "sentiment_hint": "negative"
-        },
-        {
-          "headline": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
-          "date": "2026-12-30 00:30",
-          "summary": "Quick Read Sen. Elizabeth Warren is criticizing Amazon and other major retailers for keeping tariff refunds rather than returning the savings to customers who paid higher prices while the tariffs were",
-          "source": "Yahoo",
-          "keyword_matched": "tariff",
-          "sentiment_hint": "negative"
         }
       ],
-      "scanned_at": "2026-12-31T19:01:05.627850"
+      "scanned_at": "2027-01-01T19:01:43.659785"
     },
     "FCX": {
       "insider_signal": {
@@ -1214,6 +1188,38 @@
         "error": null
       },
       "trump_mentions": [
+        {
+          "headline": "Trump’s Accounts Bought Freeport 4 Times Before the Copper Tariff",
+          "date": "2027-01-01 13:52",
+          "summary": "The timing looks suspicious, but the disclosures tell a quieter story than the viral claims suggest. Before blaming the trades for Freeport's surge, check what the filings show, what the tariff actual",
+          "source": "Yahoo",
+          "keyword_matched": "trump",
+          "sentiment_hint": "negative"
+        },
+        {
+          "headline": "Buy Freeport Stock On The Copper Tariff, Or Wait?",
+          "date": "2027-01-01 13:31",
+          "summary": "Freeport-McMoRan is a big American copper miner. Its stock jumped 13% after the President put a 15% tariff, an import tax, on copper from other countries. When foreign copper costs more, American mine",
+          "source": "Yahoo",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "headline": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
+          "date": "2026-12-31 21:49",
+          "summary": "A sharp rise in oil prices and renewed geopolitical uncertainty rattled markets, complicating the outlook for stocks heading into the new year.",
+          "source": "Yahoo",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "headline": "Copper Tariffs Just Changed The Case For Freeport McMoRan Stock",
+          "date": "2026-12-31 21:08",
+          "summary": "Copper just went from a background metal to front-page story, with new U.S. tariffs and a spike in COMEX prices suddenly reshaping how investors think about refined supply, domestic production and any",
+          "source": "Yahoo",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "neutral"
+        },
         {
           "headline": "Copper prices jump after Trump imposes new tariff",
           "date": "2026-12-31 16:34",
@@ -1239,80 +1245,45 @@
           "sentiment_hint": "positive"
         },
         {
+          "headline": "Copper surges as White House imposes 15% tariff",
+          "date": "2026-12-31 14:58",
+          "summary": "In a move that took the market by surprise, the White House announced 15% tariffs on imports of refined copper beginning January 1, 2027. CNBC's Pippa Stevens discusses.",
+          "source": "CNBC",
+          "keyword_matched": "tariff",
+          "sentiment_hint": "negative"
+        },
+        {
           "headline": "Copper Stocks Rally as Trump Imposes Tariffs on Refined Copper Imports",
           "date": "2026-12-31 14:40",
           "summary": "US-listed shares of copper miners rallied Thursday after President Donald Trump imposed a 15% tariff",
           "source": "Yahoo",
           "keyword_matched": "trump",
           "sentiment_hint": "positive"
-        },
-        {
-          "headline": "Trump’s Tariff Flipped Copper’s Whole Year in One Night",
-          "date": "2026-12-31 12:37",
-          "summary": "Copper was headed for its first losing year since 2022 until a late-night signature changed the math. Now a widening gap between New York and London prices raises a harder question: who actually profi",
-          "source": "Yahoo",
-          "keyword_matched": "trump",
-          "sentiment_hint": "negative"
-        },
-        {
-          "headline": "Copper Is Next. Here’s What Tariffs Did to Steel and Aluminum Stocks",
-          "date": "2026-12-31 12:02",
-          "summary": "Steel and aluminum faced the same 50% tariff, yet one group of stocks soared while the other collapsed. Before copper's new duties hit the market, see which side of that split Freeport-McMoRan could l",
-          "source": "Yahoo",
-          "keyword_matched": "tariff",
-          "sentiment_hint": "neutral"
-        },
-        {
-          "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
-          "date": "2026-12-31 07:52",
-          "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-          "source": "CNBC",
-          "keyword_matched": "trump",
-          "sentiment_hint": "positive"
-        },
-        {
-          "headline": "Global copper stocks soar as U.S. tariff decision lifts metal prices",
-          "date": "2026-12-31 06:02",
-          "summary": "Investing.com -- Global copper stocks rallied on Thursday after U.S. President Donald Trump finalized tariffs on refined copper imports, sending international metal prices sharply higher and reviving ",
-          "source": "Yahoo",
-          "keyword_matched": "tariff",
-          "sentiment_hint": "negative"
         }
       ],
-      "scanned_at": "2026-12-31T19:01:07.679072"
+      "scanned_at": "2027-01-01T19:01:44.573451"
     },
     "NEE": {
       "insider_signal": {
         "ticker": "NEE",
         "days_back": 60,
         "open_market_buys": 3,
-        "open_market_sells": 3,
+        "open_market_sells": 2,
         "compensation_grants": 0,
-        "net_open_market_value": -573892.0,
-        "net_open_market_fmt": "-$574K",
+        "net_open_market_value": 11588.0,
+        "net_open_market_fmt": "+$12K",
         "largest_single_transaction": {
-          "name": "Dunne Michael",
-          "direction": "sell",
-          "dollar_value": 585480,
-          "dollar_fmt": "$585K",
-          "date": "2026-11-02",
-          "shares_traded": 6888,
-          "price_per_share": 85,
+          "name": "CAMAREN JAMES LAWRENCE",
+          "direction": "buy",
+          "dollar_value": 22809.6,
+          "dollar_fmt": "$23K",
+          "date": "2026-12-15",
+          "shares_traded": 288,
+          "price_per_share": 79.2,
           "transaction_code": ""
         },
-        "notable_transactions": [
-          {
-            "name": "Dunne Michael",
-            "direction": "sell",
-            "dollar_value": 585480,
-            "dollar_fmt": "$585K",
-            "date": "2026-11-02",
-            "shares_traded": 6888,
-            "price_per_share": 85,
-            "transaction_code": ""
-          }
-        ],
-        "signal_strength": "strong_sell",
+        "notable_transactions": [],
+        "signal_strength": "neutral",
         "error": null
       },
       "trump_mentions": [
@@ -1325,7 +1296,7 @@
           "sentiment_hint": "neutral"
         }
       ],
-      "scanned_at": "2026-12-31T19:01:08.904787"
+      "scanned_at": "2027-01-01T19:01:45.606586"
     },
     "PLD": {
       "insider_signal": {
@@ -1362,7 +1333,7 @@
         "error": null
       },
       "trump_mentions": [],
-      "scanned_at": "2026-12-31T19:01:10.535414"
+      "scanned_at": "2027-01-01T19:01:46.531089"
     }
   }
 }
